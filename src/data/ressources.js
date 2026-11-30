@@ -892,4 +892,50 @@ export const ressources = [
 <p>Ces usages se travaillent à partir des documents et des situations de votre service dans la formation <a href="/metiers/">IA &amp; Métiers</a>, construite sur mesure.</p>
 <p class="note">Cet article donne une information générale et ne constitue pas un conseil juridique.</p>`,
   },
+  {
+    slug: 'donner-exemples-ia-prompt',
+    titre: "Donner des exemples à l'IA : pourquoi et comment ?",
+    description:
+      "Ton, structure, longueur : comment choisir et présenter des exemples dans une consigne pour obtenir d'un assistant IA le résultat que vous attendez.",
+    theme: 'Acculturation IA',
+    lecture: 5,
+    date: '2026-11-30',
+    module: { href: '/acculturation/', nom: 'la formation Acculturation IA' },
+    corps: `
+<p>Joindre à sa consigne un ou plusieurs exemples du résultat attendu est souvent le moyen le plus rapide d'obtenir d'un assistant IA le bon ton, la bonne longueur et la bonne structure. Choisissez deux ou trois exemples déjà validés, dites ce qu'il faut en reprendre et ce qu'il ne faut pas copier, et retirez-en toute donnée personnelle avant de les transmettre.</p>
+<h2>Pourquoi un exemple aide</h2>
+<p>Décrire un résultat laisse une part d'interprétation. « Un ton cordial mais direct » ou « un compte rendu court » ne veulent pas dire la même chose pour tout le monde, ni pour l'assistant. Un exemple montre ce que les mots décrivent mal : la longueur réelle, l'ordre des parties, le niveau de détail, la façon de s'adresser au lecteur. Il complète les quatre éléments d'une bonne consigne détaillés dans <a href="/ressources/rediger-un-bon-prompt/">Comment rédiger un bon prompt</a>, en particulier le format.</p>
+<h2>Quand en donner, quand s'en passer</h2>
+<p>Un exemple est utile dès que le résultat doit ressembler à quelque chose qui existe déjà :</p>
+<ul>
+<li><strong>Un document à la forme fixe.</strong> Le compte rendu de réunion de votre service, une note de synthèse pour la direction, une fiche produit.</li>
+<li><strong>Un ton propre à l'entreprise.</strong> La façon dont vous répondez aux clients ou présentez une offre.</li>
+<li><strong>Un classement.</strong> Quelques demandes déjà rangées dans la bonne catégorie aident l'assistant à classer les suivantes de la même façon.</li>
+<li><strong>Une tâche récurrente.</strong> Ce que vous produisez chaque semaine selon le même modèle.</li>
+</ul>
+<p>Il est en revanche inutile pour une question simple, et peut même gêner quand vous cherchez des idées : l'assistant a tendance à proposer des variantes de l'exemple plutôt que des pistes nouvelles.</p>
+<h2>Bien choisir ses exemples</h2>
+<ul>
+<li><strong>Des exemples validés.</strong> Prenez des textes déjà relus et dont vous êtes satisfait : l'assistant reproduira aussi leurs défauts.</li>
+<li><strong>Des exemples représentatifs.</strong> Évitez le cas exceptionnel, que l'assistant prendrait pour la règle.</li>
+<li><strong>Deux ou trois exemples différents.</strong> Avec un seul, l'assistant risque de le recopier de près. Plusieurs exemples l'aident à distinguer ce qui est commun, et donc attendu, de ce qui est propre à chaque cas.</li>
+<li><strong>Des exemples anonymisés.</strong> Remplacez les noms, coordonnées et références par des mentions neutres comme « le client » ou « la société A ».</li>
+</ul>
+<h2>Les présenter dans la consigne</h2>
+<ol>
+<li><strong>Séparer clairement les exemples de la demande</strong>, par exemple sous les intitulés « Exemple 1 », « Exemple 2 », puis « Ma demande ».</li>
+<li><strong>Dire ce qu'il faut reprendre</strong> : la structure, la longueur, le ton.</li>
+<li><strong>Dire ce qu'il ne faut pas reprendre</strong> : le contenu, les chiffres, les noms.</li>
+<li><strong>Fournir ensuite la matière du nouveau cas</strong> : vos notes, le document à traiter, les informations utiles.</li>
+</ol>
+<h2>Un exemple de consigne</h2>
+<p>« Je prépare chaque vendredi une note de suivi de l'activité pour la direction. Voici deux notes des semaines précédentes, dont j'ai retiré les noms des clients : [coller les deux notes]. Elles montrent ce que j'attends : trois parties courtes (ce qui a avancé, ce qui bloque, ce qui est à décider), une demi-page au plus, des phrases simples. Rédige la note de cette semaine à partir de mes notes ci-dessous, avec la même structure et le même ton. Ne reprends aucune information des notes précédentes. »</p>
+<h2>Les pièges à éviter</h2>
+<ul>
+<li><strong>La copie trop fidèle.</strong> L'assistant peut reprendre une phrase, une date ou un chiffre de l'exemple. Relisez le résultat en le comparant à vos notes, pas seulement à l'exemple.</li>
+<li><strong>Des exemples qui se contredisent.</strong> Si l'un est très formel et l'autre familier, le résultat hésitera entre les deux.</li>
+<li><strong>Des exemples périmés.</strong> Un ancien modèle de document ou une offre qui a changé se retrouve dans la réponse.</li>
+</ul>
+<p>Une fois trouvés, de bons exemples méritent d'être partagés : ils ont leur place dans une <a href="/ressources/bibliotheque-prompts-equipe/">bibliothèque de prompts d'équipe</a>, à côté de la consigne qui les accompagne. Construire ses consignes et vérifier ce qu'elles produisent se pratique dans la formation <a href="/acculturation/">Acculturation IA</a>, à partir des documents et des tâches de vos équipes.</p>`,
+  },
 ];
