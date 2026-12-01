@@ -938,4 +938,48 @@ export const ressources = [
 </ul>
 <p>Une fois trouvés, de bons exemples méritent d'être partagés : ils ont leur place dans une <a href="/ressources/bibliotheque-prompts-equipe/">bibliothèque de prompts d'équipe</a>, à côté de la consigne qui les accompagne. Construire ses consignes et vérifier ce qu'elles produisent se pratique dans la formation <a href="/acculturation/">Acculturation IA</a>, à partir des documents et des tâches de vos équipes.</p>`,
   },
+  {
+    slug: 'anonymiser-document-avant-ia',
+    titre: "Comment anonymiser un document avant de le confier à l'IA ?",
+    description:
+      "Noms, identifiants, détails indirects, métadonnées : la méthode pour retirer les données personnelles d'un document avant de le transmettre à un assistant IA.",
+    theme: 'RGPD & réglementation',
+    lecture: 5,
+    date: '2026-12-01',
+    module: { href: '/rgpd-reglementation/', nom: 'la formation RGPD & réglementation' },
+    corps: `
+<p>Pour anonymiser un document avant de le confier à un assistant IA, retirez ou remplacez tout ce qui permet de reconnaître une personne : les noms et coordonnées, mais aussi les numéros et les détails qui, mis ensemble, la désignent. Travaillez sur une copie, remplacez chaque personne par une mention neutre et toujours la même, puis relisez le document en entier avant de l'envoyer. Si la tâche ne peut pas se faire sans ces informations, elle ne se fait que dans un outil autorisé par l'entreprise.</p>
+<h2>Anonymiser ou pseudonymiser : la différence</h2>
+<p>Remplacer « Mme Martin » par « Cliente A » en gardant de côté une liste qui permet de retrouver qui est qui, c'est pseudonymiser. Au sens du RGPD, des données pseudonymisées restent des données personnelles. L'anonymisation, elle, rend la réidentification impossible, ce qui est plus difficile à obtenir qu'il n'y paraît. Au quotidien, l'objectif est plus simple : ne transmettre à l'outil que ce dont la tâche a réellement besoin.</p>
+<h2>Ce qu'il faut repérer</h2>
+<ul>
+<li><strong>Les identifiants directs.</strong> Noms, prénoms, signatures, photos.</li>
+<li><strong>Les coordonnées.</strong> Adresses postales et électroniques, numéros de téléphone.</li>
+<li><strong>Les numéros.</strong> Numéro de client, de dossier, de contrat, de sécurité sociale, coordonnées bancaires, immatriculation.</li>
+<li><strong>Les détails indirects.</strong> Une fonction unique dans l'entreprise, une date précise associée à un événement, un lieu : pris séparément ils semblent anodins, ensemble ils désignent quelqu'un.</li>
+<li><strong>Les éléments cachés.</strong> Commentaires, historique des modifications, onglets masqués d'un tableur, propriétés du fichier qui indiquent son auteur.</li>
+</ul>
+<p>Pensez aussi aux informations qui ne sont pas personnelles mais confidentielles : le nom d'une société cliente, un prix négocié, une clause de contrat.</p>
+<h2>La méthode en cinq étapes</h2>
+<ol>
+<li><strong>Partir de la tâche.</strong> Demandez-vous ce dont l'assistant a besoin. Résumer une réclamation ne demande pas le nom du client, seulement le contenu de sa demande.</li>
+<li><strong>Travailler sur une copie.</strong> Le document d'origine reste intact, et vous gardez la référence pour remettre les vraies informations ensuite.</li>
+<li><strong>Remplacer de façon cohérente.</strong> « Client A », « Salarié 1 », « Société B » : la même personne garde la même mention partout, sinon la réponse devient confuse. La fonction rechercher et remplacer de votre traitement de texte fait gagner du temps.</li>
+<li><strong>Généraliser quand c'est utile.</strong> Une tranche d'âge plutôt qu'une date de naissance, un mois plutôt qu'un jour précis, une région plutôt qu'une adresse, si ce détail sert à la tâche.</li>
+<li><strong>Relire en entier.</strong> En-têtes, pieds de page, signatures, tableaux et notes. Copier le texte utile dans un document neuf évite d'emporter les commentaires et l'historique.</li>
+</ol>
+<p>Une fois la réponse obtenue, c'est vous qui remettez les vrais noms, hors de l'outil.</p>
+<h2>Un exemple avant / après</h2>
+<p><strong>Avant :</strong> « Mme Martin, cliente n° 20417, nous a appelés le 12 mars depuis Annecy pour contester sa facture de 1 240 euros. »</p>
+<p><strong>Après :</strong> « La cliente A nous a appelés en mars pour contester une facture. »</p>
+<p>Pour rédiger une réponse polie et claire, la seconde version suffit. Le montant, la date et la référence seront ajoutés au moment de relire la réponse.</p>
+<h2>Les limites à connaître</h2>
+<ul>
+<li><strong>Demander à l'IA d'anonymiser le document, c'est déjà le lui transmettre.</strong> Le nettoyage se fait avant l'envoi, pas par l'outil lui-même, sauf s'il est autorisé par l'entreprise pour ces données.</li>
+<li><strong>Certains documents ne s'anonymisent pas vraiment.</strong> Un CV, un dossier médical ou la situation d'une personne dans une petite équipe restent reconnaissables même sans le nom. Dans ce cas, renoncez à l'outil ou demandez conseil à votre délégué à la protection des données.</li>
+<li><strong>Anonymiser ne remplace pas les autres règles.</strong> L'outil à utiliser et les informations interdites restent fixés par votre <a href="/ressources/charte-usage-ia-entreprise/">charte d'usage de l'IA</a>.</li>
+</ul>
+<p>Ce geste complète les <a href="/ressources/ia-rgpd-reflexes-entreprise/">six réflexes avant d'utiliser un assistant IA au travail</a>. Savoir repérer une donnée personnelle dans un document réel se travaille sur les cas de vos équipes dans la formation <a href="/rgpd-reglementation/">RGPD &amp; réglementation</a>.</p>
+<p class="note">Cet article donne une information générale et ne constitue pas un conseil juridique.</p>`,
+  },
 ];
