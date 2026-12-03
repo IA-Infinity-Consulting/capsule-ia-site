@@ -982,4 +982,52 @@ export const ressources = [
 <p>Ce geste complète les <a href="/ressources/ia-rgpd-reflexes-entreprise/">six réflexes avant d'utiliser un assistant IA au travail</a>. Savoir repérer une donnée personnelle dans un document réel se travaille sur les cas de vos équipes dans la formation <a href="/rgpd-reglementation/">RGPD &amp; réglementation</a>.</p>
 <p class="note">Cet article donne une information générale et ne constitue pas un conseil juridique.</p>`,
   },
+  {
+    slug: 'organiser-projets-assistant-ia',
+    titre: 'Projets dans un assistant IA : comment les organiser ?',
+    description:
+      "Un projet par activité, des instructions courtes, quelques documents fiables : la méthode pour organiser son travail dans les projets d'un assistant IA.",
+    theme: 'Assistants IA',
+    lecture: 5,
+    date: '2026-12-03',
+    module: { href: '/bootcamp-claude/', nom: 'le Bootcamp Claude' },
+    corps: `
+<p>Pour bien organiser les projets d'un assistant IA, créez un projet par activité récurrente, donnez-lui des instructions courtes qui fixent le contexte et le format attendu, et joignez seulement les documents utiles à cette activité. Un projet bien tenu évite de réexpliquer sa situation à chaque conversation et rend les réponses plus régulières d'une fois à l'autre.</p>
+<h2>À quoi sert un projet</h2>
+<p>Des assistants comme Claude ou ChatGPT proposent des projets : un espace qui regroupe des conversations, des instructions communes et des documents de référence. Tout ce qui est placé dans le projet sert de point de départ aux nouvelles conversations qui y sont ouvertes. Sans projet, chaque échange commence de zéro : il faut redire qui l'on est, ce que l'on attend et coller à nouveau les mêmes documents.</p>
+<h2>Un projet par activité, pas par outil</h2>
+<p>Le découpage le plus utile suit vos tâches récurrentes. Par exemple :</p>
+<ul>
+<li><strong>Relation client</strong> : réponses aux demandes, relances, réclamations.</li>
+<li><strong>Comptes rendus</strong> : réunions d'équipe, points avec la direction.</li>
+<li><strong>Communication</strong> : publications, présentations d'offres, textes du site.</li>
+<li><strong>Un dossier ponctuel</strong> : un appel d'offres, un déménagement, le lancement d'un service.</li>
+</ul>
+<p>Évitez à l'inverse le projet fourre-tout. Des instructions pensées pour les relances clients n'ont rien à faire dans un compte rendu de réunion, et des documents sans rapport avec la tâche brouillent les réponses.</p>
+<h2>Rédiger les instructions du projet</h2>
+<p>Les instructions s'appliquent à toutes les conversations du projet. Elles reprennent les éléments stables d'une bonne consigne, décrits dans le guide « Comment rédiger un bon prompt » :</p>
+<ol>
+<li><strong>Le contexte.</strong> Votre fonction, votre entreprise, vos interlocuteurs habituels.</li>
+<li><strong>Le rôle attendu.</strong> Préparer des brouillons, résumer, proposer une structure.</li>
+<li><strong>Le format.</strong> Longueur, ton, structure type des documents produits.</li>
+<li><strong>Les limites.</strong> « N'invente aucun chiffre ni engagement », « Si une information manque, demande-la ».</li>
+</ol>
+<p>Quelques lignes suffisent. Ce qui change d'une demande à l'autre, comme les notes du jour ou le message à traiter, se donne dans la conversation, pas dans les instructions.</p>
+<h2>Choisir les documents à joindre</h2>
+<p>Joignez les documents qui font référence pour l'activité : une présentation de l'offre, une procédure, deux ou trois exemples déjà validés du résultat attendu. Des exemples bien choisis aident l'assistant à reprendre votre ton et votre structure : voir <a href="/ressources/donner-exemples-ia-prompt/">Donner des exemples à l'IA</a>. Pour savoir quels documents préparer et comment les tenir à jour, le guide sur la <a href="/ressources/base-connaissances-ia-documents/">base de connaissances IA</a> détaille la méthode.</p>
+<h2>Les précautions à garder</h2>
+<ul>
+<li><strong>Un outil autorisé.</strong> Un projet rassemble souvent plus d'informations qu'une conversation isolée : il ne se crée que dans l'outil et le compte validés par l'entreprise.</li>
+<li><strong>Pas de données personnelles sans nécessité.</strong> Les documents du projet décrivent vos façons de faire, pas vos clients ou vos salariés. Retirez noms, coordonnées et références avant de les joindre.</li>
+<li><strong>Attention au partage.</strong> Si l'outil permet de partager un projet avec des collègues, vérifiez ce que chacun pourra voir avant de l'ouvrir.</li>
+<li><strong>Une relecture qui reste nécessaire.</strong> Un projet bien réglé produit des réponses plus régulières, pas des réponses garanties. Les chiffres, noms et engagements se contrôlent toujours.</li>
+</ul>
+<h2>Faire vivre ses projets</h2>
+<ul>
+<li><strong>Corriger les instructions</strong> dès que vous reprenez souvent la même chose dans les réponses.</li>
+<li><strong>Remplacer les documents périmés</strong> plutôt que d'ajouter une nouvelle version à côté de l'ancienne.</li>
+<li><strong>Fermer les projets terminés</strong>, en les archivant ou en les supprimant selon ce que permet l'outil, pour garder une liste courte et lisible.</li>
+</ul>
+<p>Configurer un projet, rédiger ses instructions et organiser son travail au quotidien fait partie de la prise en main pratiquée dans le <a href="/bootcamp-claude/">Bootcamp Claude</a>, comme dans le Bootcamp ChatGPT.</p>`,
+  },
 ];
