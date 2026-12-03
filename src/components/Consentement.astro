@@ -1,16 +1,18 @@
 ---
-// Bandeau de consentement + Pixel Meta. Le Pixel n'est chargé qu'après un
-// « Accepter » (règle de la CNIL) ; le choix est gardé 6 mois puis redemandé.
-// Rien n'est rendu tant que META_PIXEL_ID est vide (src/data/suivi.js).
-import { META_PIXEL_ID } from '../data/suivi.js';
+// Bandeau de consentement + Pixel Meta + balise Google. Aucun des deux n'est
+// chargé avant un « Accepter » (règle de la CNIL) ; le choix est gardé 6 mois
+// puis redemandé. Rien n'est rendu tant que les deux identifiants sont vides
+// (src/data/suivi.js).
+import { META_PIXEL_ID, GOOGLE_TAG_ID } from '../data/suivi.js';
+const ACTIF = META_PIXEL_ID || GOOGLE_TAG_ID;
 ---
 
-{META_PIXEL_ID && (
+{ACTIF && (
   <div class="ck" id="ck" hidden role="dialog" aria-modal="false" aria-labelledby="ck-titre">
     <p class="ck-titre" id="ck-titre">Cookies publicitaires</p>
     <p class="ck-texte">
-      Avec votre accord, nous utilisons le Pixel Meta pour mesurer l'efficacité de nos publicités sur Facebook et
-      Instagram. Aucun traceur n'est déposé sans votre accord, et vous pouvez changer d'avis à tout moment. <a href="/confidentialite/">En savoir plus</a>
+      Avec votre accord, nous utilisons le Pixel Meta et la balise Google pour mesurer l'efficacité de nos publicités
+      sur Facebook, Instagram et Google. Aucun traceur n'est déposé sans votre accord, et vous pouvez changer d'avis à tout moment. <a href="/confidentialite/">En savoir plus</a>
     </p>
     <div class="ck-actions">
       <button type="button" class="ck-btn" data-ck="non">Refuser</button>
@@ -18,8 +20,8 @@ import { META_PIXEL_ID } from '../data/suivi.js';
     </div>
   </div>
 )}
-{META_PIXEL_ID && (
-  <script is:inline define:vars={{ ID: META_PIXEL_ID }}>
+{ACTIF && (
+  <script is:inline define:vars={{ ID: META_PIXEL_ID, GID: GOOGLE_TAG_ID }}>
     (function () {
       if (window.__capsuleCk) return;
       window.__capsuleCk = true;
@@ -33,8 +35,23 @@ import { META_PIXEL_ID } from '../data/suivi.js';
       function ecrire(c) {
         try { localStorage.setItem(CLE, JSON.stringify({ c: c, t: Date.now() })); } catch (e) {}
       }
+      // Balise Google : le bloc fourni par Google Ads, chargé seulement après
+      // l'accord — d'où les quatre signaux de consentement posés sur « granted ».
+      function chargerGoogle() {
+        if (!GID || window.gtag) return;
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = function () { window.dataLayer.push(arguments); };
+        window.gtag('consent', 'default', {
+          ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'
+        });
+        window.gtag('js', new Date());
+        var g = document.createElement('script');
+        g.async = true; g.src = 'https://www.googletagmanager.com/gtm.js?id=' + GID;
+        document.head.appendChild(g);
+      }
       function charger() {
-        if (window.fbq) return;
+        chargerGoogle();
+        if (!ID || window.fbq) return;
         var n = (window.fbq = function () { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments); });
         if (!window._fbq) window._fbq = n;
         n.push = n; n.loaded = true; n.version = '2.0'; n.queue = [];
@@ -46,7 +63,7 @@ import { META_PIXEL_ID } from '../data/suivi.js';
       function page() {
         var choix = lire(), b = document.getElementById('ck');
         if (b) b.hidden = choix !== null;
-        if (choix === 'oui') { charger(); window.fbq('track', 'PageView'); }
+        if (choix === 'oui') { charger(); if (window.fbq) window.fbq('track', 'PageView'); }
       }
       document.addEventListener('click', function (e) {
         var t = e.target.closest && e.target.closest('[data-ck], [data-ck-ouvrir]');
@@ -56,11 +73,13 @@ import { META_PIXEL_ID } from '../data/suivi.js';
         var avant = lire(), c = t.getAttribute('data-ck');
         ecrire(c);
         if (b) b.hidden = true;
-        if (c === 'oui' && avant !== 'oui') { charger(); window.fbq('track', 'PageView'); }
+        if (c === 'oui' && avant !== 'oui') { charger(); if (window.fbq) window.fbq('track', 'PageView'); }
         if (c === 'non' && avant === 'oui') location.reload();
       });
       window.addEventListener('capsule:devis', function () {
-        if (lire() === 'oui' && window.fbq) window.fbq('track', 'Lead', { content_name: 'Demande de devis' });
+        if (lire() !== 'oui') return;
+        if (window.fbq) window.fbq('track', 'Lead', { content_name: 'Demande de devis' });
+        if (window.gtag) window.gtag('event', 'generate_lead', { content_name: 'Demande de devis' });
       });
       document.addEventListener('astro:page-load', page);
       if (document.readyState !== 'loading') page();
