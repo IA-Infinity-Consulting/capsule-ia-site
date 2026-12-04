@@ -1030,4 +1030,46 @@ export const ressources = [
 </ul>
 <p>Configurer un projet, rédiger ses instructions et organiser son travail au quotidien fait partie de la prise en main pratiquée dans le <a href="/bootcamp-claude/">Bootcamp Claude</a>, comme dans le Bootcamp ChatGPT.</p>`,
   },
+  {
+    slug: 'ia-achats-pme-usages',
+    titre: 'IA et achats : quels usages pour une PME ?',
+    description:
+      "Expression du besoin, demandes de devis, lecture des conditions, négociation : les usages utiles de l'IA aux achats d'une PME et les règles à garder.",
+    theme: 'IA & Métiers',
+    lecture: 5,
+    date: '2026-12-04',
+    module: { href: '/metiers/', nom: 'la formation IA & Métiers' },
+    corps: `
+<p>Aux achats d'une PME, l'IA générative aide surtout à préparer : formuler un besoin, rédiger une demande de devis, faire ressortir les points clés des conditions d'un fournisseur, organiser une négociation. Elle ne connaît ni vos fournisseurs, ni vos prix, ni vos contraintes, sauf si vous les lui donnez : le choix du fournisseur, les montants et les engagements restent décidés et vérifiés par l'acheteur.</p>
+<h2>Ce que l'IA fait bien, ce qui reste à l'acheteur</h2>
+<p>Un assistant IA est à l'aise avec le texte : structurer, résumer, comparer des documents, reformuler un message. Il ne sait pas en revanche si un fournisseur est fiable, si un prix est correct pour votre marché ou si une clause vous est favorable. Il peut aussi se tromper en recopiant un montant ou en résumant une condition. Sa réponse est un point de départ, jamais une décision d'achat.</p>
+<h2>Six usages concrets</h2>
+<ul>
+<li><strong>Formuler le besoin.</strong> Partir des demandes, souvent floues, d'un service interne et obtenir une expression du besoin structurée : quantités, usage prévu, contraintes, délais, critères de choix. Les questions restées sans réponse apparaissent vite.</li>
+<li><strong>Rédiger une demande de devis.</strong> Préparer un même message pour plusieurs fournisseurs, avec les informations attendues dans chaque réponse. Des réponses construites sur la même trame se comparent plus facilement.</li>
+<li><strong>Faire ressortir les points clés des conditions d'un fournisseur.</strong> Délais de livraison, conditions de paiement, garanties, pénalités, durée d'engagement, conditions de résiliation : l'assistant les rassemble, vous les vérifiez dans le texte.</li>
+<li><strong>Comparer des offres.</strong> Mettre plusieurs devis dans un tableau, une ligne par critère, en indiquant « non précisé » quand une information manque. La méthode pour confier ce type de tâche est détaillée dans <a href="/ressources/deleguer-tache-agent-ia/">Déléguer une tâche à un agent IA</a>.</li>
+<li><strong>Préparer une négociation.</strong> Lister vos objectifs, les points sur lesquels vous pouvez céder, les questions à poser et les objections probables du fournisseur. Vous pouvez aussi demander à l'assistant de jouer le rôle du commercial pour vous entraîner.</li>
+<li><strong>Écrire aux fournisseurs.</strong> Relance pour un retard de livraison, signalement d'un défaut, demande de précision : un brouillon clair et courtois, que vous complétez et relisez.</li>
+</ul>
+<h2>Un exemple de consigne</h2>
+<p>« Je suis acheteur dans une PME industrielle. Voici trois devis de fournisseurs d'emballages, dont j'ai retiré le nom des entreprises : [coller les devis]. Prépare un tableau comparatif : prix unitaire, quantité minimale de commande, délai de livraison, frais de port, conditions de paiement. Reprends uniquement ce qui figure dans les devis ; si une information manque, écris “non précisé”. Ne fais aucune recommandation. »</p>
+<p>La consigne donne le contexte, la matière et le format attendu, et fixe deux limites : rien n'est supposé, et le choix reste à l'acheteur.</p>
+<h2>Les règles à garder</h2>
+<ul>
+<li><strong>Protéger les informations confidentielles.</strong> Prix négociés, conditions particulières, contrats en cours, données sur vos fournisseurs : ces informations ne vont que dans un outil autorisé par l'entreprise, et seulement si la tâche l'exige. Sinon, remplacez les noms et les montants par des mentions neutres.</li>
+<li><strong>Refaire les calculs.</strong> Un total, une remise ou un coût rapporté à l'unité se recalcule dans le tableur, pas sur la foi de la réponse.</li>
+<li><strong>Vérifier dans le document d'origine.</strong> Chaque montant, délai ou condition repris par l'assistant se contrôle dans le devis ou le contrat. Les contrôles utiles sont détaillés dans <a href="/ressources/verifier-reponse-ia/">Comment vérifier une réponse d'IA</a>.</li>
+<li><strong>Faire valider ce qui engage.</strong> Une clause de contrat qui pose question se soumet au service juridique ou à votre conseil, et une commande suit vos règles habituelles de validation.</li>
+</ul>
+<h2>Par où commencer</h2>
+<ol>
+<li><strong>Choisir une tâche de rédaction récurrente</strong>, par exemple les demandes de devis ou les relances de livraison.</li>
+<li><strong>Rassembler vos modèles</strong> : demandes déjà envoyées, grille de critères de choix, conditions générales d'achat si vous en avez.</li>
+<li><strong>Tester sur un achat terminé</strong>, anonymisé, et comparer le résultat avec ce que vous aviez fait.</li>
+<li><strong>Garder les consignes qui fonctionnent</strong> pour les réutiliser et les partager avec les collègues qui achètent aussi.</li>
+</ol>
+<p>Ces usages se travaillent à partir des documents et des achats de votre entreprise dans la formation <a href="/metiers/">IA &amp; Métiers</a>, construite sur mesure.</p>
+<p class="note">Cet article donne une information générale et ne constitue pas un conseil juridique.</p>`,
+  },
 ];
