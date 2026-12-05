@@ -1072,4 +1072,45 @@ export const ressources = [
 <p>Ces usages se travaillent à partir des documents et des achats de votre entreprise dans la formation <a href="/metiers/">IA &amp; Métiers</a>, construite sur mesure.</p>
 <p class="note">Cet article donne une information générale et ne constitue pas un conseil juridique.</p>`,
   },
+  {
+    slug: 'recenser-usages-ia-entreprise',
+    titre: "Usages de l'IA en entreprise : comment les recenser ?",
+    description:
+      "Outils, tâches, informations transmises, fréquence : la méthode pour recenser les usages réels de l'IA dans une PME et décider quoi encadrer.",
+    theme: 'Conduite du changement',
+    lecture: 5,
+    date: '2026-12-05',
+    module: { href: '/acculturation/', nom: 'la formation Acculturation IA' },
+    corps: `
+<p>Pour recenser les usages de l'IA dans son entreprise, demandez à chaque équipe quels outils elle utilise, pour quelles tâches et avec quelles informations, en garantissant qu'aucune réponse ne sera reprochée. Rassemblez les réponses dans un tableau simple, classez les usages selon leur utilité et leur niveau de risque, puis décidez ce que vous généralisez, ce que vous encadrez et ce que vous arrêtez. Ce recensement sert ensuite de base à la charte, au plan de formation et au choix des outils.</p>
+<h2>Pourquoi commencer par un recensement</h2>
+<p>Dans la plupart des entreprises, l'IA est utilisée avant toute décision de la direction : un commercial reformule ses courriels avec un assistant gratuit, un collègue résume des documents, un responsable prépare ses présentations. Sans connaître ces usages, on rédige une charte à côté des vrais risques et on forme sur des cas qui ne correspondent pas au quotidien. Le règlement européen sur l'IA demande par ailleurs aux entreprises qui utilisent ces systèmes de veiller à la maîtrise de l'IA de leur personnel : savoir qui utilise quoi est la première étape, comme le rappelle notre guide sur <a href="/ressources/ai-act-obligation-formation-ia/">l'obligation de former ses équipes à l'IA</a>.</p>
+<h2>Les cinq questions à poser</h2>
+<ol>
+<li><strong>Quels outils ?</strong> Assistants conversationnels, fonctions IA intégrées aux logiciels en place, extensions de navigateur, applications sur téléphone, avec un compte professionnel ou personnel.</li>
+<li><strong>Pour quelles tâches ?</strong> Rédiger, résumer, traduire, classer, chercher une information, préparer une présentation. Demandez des exemples récents plutôt que des catégories.</li>
+<li><strong>Avec quelles informations ?</strong> Des notes personnelles, des documents internes, des données de clients ou de salariés. C'est la question qui pèse le plus sur le niveau de risque.</li>
+<li><strong>À quelle fréquence ?</strong> Un usage quotidien mérite un cadre et un outil adaptés ; un essai isolé, moins.</li>
+<li><strong>Qu'est-ce qui manque ?</strong> Les tâches que les équipes aimeraient confier à l'IA, et ce qui les freine.</li>
+</ol>
+<h2>Comment collecter les réponses</h2>
+<ul>
+<li><strong>Annoncer l'objectif.</strong> Dites qu'il s'agit de comprendre et d'accompagner, pas de sanctionner. Sinon, les usages disparaissent du recensement et continuent en silence.</li>
+<li><strong>Combiner questionnaire et entretiens.</strong> Un questionnaire court donne une vue d'ensemble ; un échange par équipe fait remonter ce qu'un formulaire ne dit pas.</li>
+<li><strong>Interroger aussi le service informatique.</strong> Il sait quelles fonctions IA sont déjà activées dans les logiciels de l'entreprise, parfois sans que personne ne l'ait demandé.</li>
+</ul>
+<h2>Classer ce que l'on a trouvé</h2>
+<p>Un tableau suffit : une ligne par usage, avec le service, l'outil, la tâche, les informations transmises et la fréquence. Ajoutez l'utilité, telle que l'équipe la décrit, et le niveau de risque, qui dépend surtout des informations en jeu et de ce que l'usage engage, comme un envoi à un client ou une décision concernant une personne. Trois cas apparaissent :</p>
+<ul>
+<li><strong>Les usages à généraliser.</strong> Utiles, sans donnée sensible, faciles à partager : ils alimentent la formation et la bibliothèque de consignes de l'équipe.</li>
+<li><strong>Les usages à encadrer.</strong> Utiles, mais pratiqués avec des informations qui ne devraient pas sortir de l'entreprise ou dans un outil non validé : fournissez un outil autorisé et une règle claire, sans interdire la tâche.</li>
+<li><strong>Les usages à arrêter.</strong> Décisions sur des personnes, données qui ne doivent pas circuler : ils attendent qu'un cadre soit défini avec les personnes compétentes.</li>
+</ul>
+<h2>Ce que l'on en fait ensuite</h2>
+<p>Le recensement n'a d'intérêt que s'il sert à décider. Il nourrit la <a href="/ressources/charte-usage-ia-entreprise/">charte d'usage de l'IA</a>, qui peut alors citer des exemples tirés de l'entreprise plutôt que des principes généraux. Il indique quelles équipes former en priorité et sur quels cas. Il éclaire le choix des outils : si plusieurs services utilisent déjà un assistant pour les mêmes tâches, un compte professionnel commun mérite d'être étudié. Communiquez les résultats aux équipes : elles ont répondu, elles doivent voir ce qui en découle.</p>
+<h2>Le refaire régulièrement</h2>
+<p>Les outils changent, les usages aussi. Un recensement complet à intervalle régulier, complété par un point court en réunion d'équipe, garde une image fidèle. Chaque nouvel outil adopté est l'occasion de mettre le tableau à jour.</p>
+<p>Un socle commun aide ensuite chacun à utiliser l'IA en connaissance de cause : c'est l'objet de la formation <a href="/acculturation/">Acculturation IA</a>, construite à partir des usages réels de vos équipes.</p>
+<p class="note">Cet article donne une information générale et ne constitue pas un conseil juridique.</p>`,
+  },
 ];
