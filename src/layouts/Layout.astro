@@ -10,6 +10,7 @@ import '@fontsource/poppins/900.css';
 import '../styles/global.css';
 import Consentement from '../components/Consentement.astro';
 import MenuMobile from '../components/MenuMobile.astro';
+import { GOOGLE_TAG_ID } from '../data/suivi.js';
 
 interface Props {
   title: string;
@@ -125,6 +126,29 @@ const jsonLd = {
     <script is:inline>
       document.documentElement.classList.add('js');
     </script>
+    {GOOGLE_TAG_ID && (
+      <script is:inline define:vars={{ GOOGLE_TAG_ID }}>
+        // Balise Google (gtag.js) avec mode consentement v2 : « refusé » par défaut,
+        // « accordé » seulement si le visiteur a déjà accepté dans le bandeau.
+        if (!window.gtag) {
+          window.dataLayer = window.dataLayer || [];
+          window.gtag = function () { window.dataLayer.push(arguments); };
+          var accord = false;
+          try {
+            var v = JSON.parse(localStorage.getItem('capsule-cookies') || 'null');
+            accord = !!v && v.c === 'oui' && Date.now() - v.t < 1000 * 60 * 60 * 24 * 182;
+          } catch (e) {}
+          var etat = accord ? 'granted' : 'denied';
+          window.gtag('consent', 'default', {
+            ad_storage: etat, ad_user_data: etat, ad_personalization: etat, analytics_storage: etat, wait_for_update: 500,
+          });
+          window.gtag('set', 'ads_data_redaction', !accord);
+          window.gtag('js', new Date());
+          window.gtag('config', GOOGLE_TAG_ID);
+        }
+      </script>
+    )}
+    {GOOGLE_TAG_ID && <script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${GOOGLE_TAG_ID}`}></script>}
     <ClientRouter />
   </head>
   <body>

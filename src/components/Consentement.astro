@@ -1,7 +1,8 @@
 ---
-// Bandeau de consentement + Pixel Meta + balise Google. Aucun des deux n'est
-// chargé avant un « Accepter » (règle de la CNIL) ; le choix est gardé 6 mois
-// puis redemandé. Rien n'est rendu tant que les deux identifiants sont vides
+// Bandeau de consentement + Pixel Meta + balise Google. Le Pixel n'est chargé
+// qu'après un « Accepter » ; la balise Google est posée dans le <head> (Layout)
+// en mode consentement « refusé » et passe à « accordé » après un « Accepter ».
+// Le choix est gardé 6 mois puis redemandé. Rien n'est rendu tant que les deux identifiants sont vides
 // (src/data/suivi.js).
 import { META_PIXEL_ID, GOOGLE_TAG_ID } from '../data/suivi.js';
 const ACTIF = META_PIXEL_ID || GOOGLE_TAG_ID;
@@ -35,19 +36,15 @@ const ACTIF = META_PIXEL_ID || GOOGLE_TAG_ID;
       function ecrire(c) {
         try { localStorage.setItem(CLE, JSON.stringify({ c: c, t: Date.now() })); } catch (e) {}
       }
-      // Balise Google : le bloc fourni par Google Ads, chargé seulement après
-      // l'accord — d'où les quatre signaux de consentement posés sur « granted ».
+      // Balise Google : déjà posée dans le <head> en mode « refusé » ;
+      // l'accord fait passer les quatre signaux de consentement sur « granted ».
       function chargerGoogle() {
-        if (!GID || window.gtag) return;
-        window.dataLayer = window.dataLayer || [];
-        window.gtag = function () { window.dataLayer.push(arguments); };
-        window.gtag('consent', 'default', {
+        if (!GID || !window.gtag || window.__capsuleGoogleOk) return;
+        window.__capsuleGoogleOk = true;
+        window.gtag('consent', 'update', {
           ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'
         });
-        window.gtag('js', new Date());
-        var g = document.createElement('script');
-        g.async = true; g.src = 'https://www.googletagmanager.com/gtm.js?id=' + GID;
-        document.head.appendChild(g);
+        window.gtag('set', 'ads_data_redaction', false);
       }
       function charger() {
         chargerGoogle();
@@ -77,9 +74,10 @@ const ACTIF = META_PIXEL_ID || GOOGLE_TAG_ID;
         if (c === 'non' && avant === 'oui') location.reload();
       });
       window.addEventListener('capsule:devis', function () {
+        // Google : l'évènement suit le mode consentement (sans cookie si refusé).
+        if (window.gtag) window.gtag('event', 'generate_lead', { content_name: 'Demande de devis' });
         if (lire() !== 'oui') return;
         if (window.fbq) window.fbq('track', 'Lead', { content_name: 'Demande de devis' });
-        if (window.gtag) window.gtag('event', 'generate_lead', { content_name: 'Demande de devis' });
       });
       document.addEventListener('astro:page-load', page);
       if (document.readyState !== 'loading') page();
