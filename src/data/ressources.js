@@ -1113,4 +1113,40 @@ export const ressources = [
 <p>Un socle commun aide ensuite chacun à utiliser l'IA en connaissance de cause : c'est l'objet de la formation <a href="/acculturation/">Acculturation IA</a>, construite à partir des usages réels de vos équipes.</p>
 <p class="note">Cet article donne une information générale et ne constitue pas un conseil juridique.</p>`,
   },
+  {
+    slug: 'vibe-coding-tester-prototype',
+    titre: 'Vibe coding : comment tester son prototype ?',
+    description:
+      "Cas courant, cas limites, données fictives, une correction à la fois : la méthode pour tester un prototype créé en vibe coding avant de le partager.",
+    theme: 'Vibe coding',
+    lecture: 5,
+    date: '2026-12-06',
+    module: { href: '/vibe-coding/', nom: 'la formation Vibe coding' },
+    corps: `
+<p>Pour tester un prototype créé en vibe coding, préparez vos cas d'essai avant de regarder le résultat : le cas courant, les cas limites et les erreurs de saisie. Jouez-les avec des données fictives, notez ce que vous observez et demandez les corrections une à la fois, en rejouant l'ensemble après chaque changement. Un prototype qui passe ces essais peut être montré ; il n'est pas prêt à être déployé.</p>
+<h2>Pourquoi tester soi-même</h2>
+<p>L'IA qui a produit l'outil annonce volontiers qu'il fonctionne. Elle a souvent raison pour le parcours principal, celui que vous avez décrit, et beaucoup moins pour ce que vous n'avez pas dit : un champ laissé vide, une date incohérente. Le code généré peut contenir des erreurs que seul l'usage révèle. Et personne ne connaît mieux que vous ce que l'outil doit faire, puisque c'est vous qui avez décrit le besoin, comme expliqué dans <a href="/ressources/vibe-coding-decrire-son-outil/">Vibe coding : comment décrire son outil à l'IA ?</a>.</p>
+<h2>Préparer ses cas d'essai</h2>
+<p>Écrivez la liste avant d'ouvrir le prototype : on juge mieux ce que l'on a décidé d'avance. Pour chaque fonction, prévoyez :</p>
+<ul>
+<li><strong>Le cas courant.</strong> L'utilisation normale, du début à la fin du parcours.</li>
+<li><strong>Les champs vides.</strong> Que se passe-t-il si une information obligatoire manque ?</li>
+<li><strong>Les valeurs incohérentes.</strong> Une date de retour antérieure à la date de sortie, un nombre négatif, un texte dans un champ qui attend un nombre.</li>
+<li><strong>Les doublons.</strong> La même demande saisie deux fois, un matériel déjà sorti que l'on tente d'emprunter.</li>
+<li><strong>Les volumes.</strong> Cent lignes au lieu de trois, un texte très long.</li>
+<li><strong>Les règles annoncées.</strong> Chaque règle de votre description correspond à au moins un essai.</li>
+</ul>
+<p>Notez pour chaque cas le résultat attendu, sinon on finit par trouver normal ce que l'outil fait.</p>
+<h2>Utiliser des données fictives</h2>
+<p>Un prototype n'est pas un outil validé par l'entreprise : on ne sait pas toujours où il enregistre ce que l'on y saisit ni qui pourra y accéder. N'y entrez aucune information réelle sur des clients, des salariés ou des fournisseurs. Inventez un petit jeu de données plausible et gardez-le dans un fichier : vous le réutiliserez à chaque série d'essais.</p>
+<h2>Décrire ce qui ne va pas</h2>
+<p>Quand un essai échoue, la qualité de votre description fait la rapidité de la correction. Donnez trois éléments : ce que vous avez fait, ce que vous avez observé, ce que vous attendiez. « J'ai enregistré un prêt sans date de retour, la ligne a été créée, elle aurait dû être refusée avec un message » se corrige vite. « Ça ne marche pas » conduit à des allers-retours.</p>
+<p>Demandez une correction à la fois et, avant la correction, demandez à l'IA d'expliquer d'où vient le problème : si l'explication ne correspond pas à ce que vous observez, le changement risque de passer à côté.</p>
+<h2>Rejouer tous les essais après chaque changement</h2>
+<p>Une correction peut casser ce qui fonctionnait : on corrige le dernier défaut repéré, et on découvre plus tard qu'une fonction validée la veille ne répond plus. D'où l'intérêt d'une liste écrite et d'un jeu de données fixe : rejouer l'ensemble prend quelques minutes. Certains outils permettent de demander à l'IA d'écrire des vérifications automatiques qui rejouent vos cas ; c'est utile, à condition de relire ce qu'elles vérifient réellement.</p>
+<p>Faites aussi essayer l'outil par un collègue qui ne l'a jamais vu, avec une tâche à accomplir plutôt qu'un mode d'emploi. Ce qu'il ne comprend pas seul est un défaut à corriger.</p>
+<h2>Ce que ces essais ne couvrent pas</h2>
+<p>Vos essais vérifient que l'outil fait ce que vous avez demandé. Ils ne disent rien de sa sécurité, de la protection des données, de sa tenue avec de nombreux utilisateurs ni de sa maintenance. Ces points demandent l'avis d'une personne compétente avant toute mise en service, comme le rappelle <a href="/ressources/vibe-coding-definition/">Vibe coding : définition, usages et limites</a>. Votre liste de cas d'essai lui sera utile : elle décrit ce que l'outil est censé faire.</p>
+<p>Décrire un besoin, obtenir un prototype, puis le mettre à l'épreuve avec des cas d'essai préparés fait partie de ce que l'on pratique dans la formation <a href="/vibe-coding/">Vibe coding</a>, à partir d'un besoin tiré de votre activité.</p>`,
+  },
 ];
