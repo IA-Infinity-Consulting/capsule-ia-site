@@ -1149,4 +1149,39 @@ export const ressources = [
 <p>Vos essais vérifient que l'outil fait ce que vous avez demandé. Ils ne disent rien de sa sécurité, de la protection des données, de sa tenue avec de nombreux utilisateurs ni de sa maintenance. Ces points demandent l'avis d'une personne compétente avant toute mise en service, comme le rappelle <a href="/ressources/vibe-coding-definition/">Vibe coding : définition, usages et limites</a>. Votre liste de cas d'essai lui sera utile : elle décrit ce que l'outil est censé faire.</p>
 <p>Décrire un besoin, obtenir un prototype, puis le mettre à l'épreuve avec des cas d'essai préparés fait partie de ce que l'on pratique dans la formation <a href="/vibe-coding/">Vibe coding</a>, à partir d'un besoin tiré de votre activité.</p>`,
   },
+  {
+    slug: 'automatisation-ia-surveiller-scenarios',
+    titre: 'Automatisation IA : comment surveiller ses scénarios ?',
+    description:
+      "Alertes sur erreur, journal des exécutions, test régulier, responsable nommé : comment savoir qu'une automatisation IA fonctionne encore.",
+    theme: 'Automatisation',
+    lecture: 5,
+    date: '2026-12-07',
+    module: { href: '/cerveau-ia/', nom: 'la formation Cerveau IA' },
+    corps: `
+<p>Pour surveiller une automatisation qui fait appel à l'IA, ne comptez pas sur le silence : un scénario qui ne signale rien n'est pas forcément un scénario qui fonctionne. Prévoyez une alerte à chaque erreur, un test régulier sur un cas connu, une relecture d'échantillon pour l'étape d'IA, et une personne nommée qui reçoit les alertes et sait quoi faire. Sinon, c'est souvent un client qui découvre la panne, plusieurs jours après.</p>
+<h2>Pourquoi une automatisation s'arrête sans prévenir</h2>
+<p>Un scénario assemble plusieurs outils qui ne vous appartiennent pas. Il suffit qu'un seul change pour que la chaîne casse : une connexion à renouveler, une colonne renommée dans un tableau, un formulaire modifié, un service indisponible quelques heures. Les plateformes comme Make, n8n ou Zapier gardent une trace de ces erreurs dans leur interface, mais encore faut-il que quelqu'un la regarde.</p>
+<p>L'étape d'IA ajoute une difficulté : elle peut continuer à répondre tout en répondant mal. Un modèle qui classe les demandes peut se mettre à tout ranger dans la même catégorie après une modification de la consigne. Rien ne tombe en panne au sens technique, et pourtant le résultat n'est plus bon.</p>
+<h2>Les trois signaux à mettre en place</h2>
+<ul>
+<li><strong>L'alerte sur erreur.</strong> Dès qu'une étape échoue, une personne reçoit un message dans l'outil qu'elle consulte déjà : sa messagerie ou le canal de l'équipe.</li>
+<li><strong>Le signal d'absence.</strong> Une automatisation déclenchée par un formulaire ou un courriel peut cesser de se déclencher sans produire la moindre erreur. Comparez donc ce qui a été traité à ce qui aurait dû l'être : si le formulaire reçoit des demandes mais que le tableau de suivi ne bouge plus, quelque chose ne va pas.</li>
+<li><strong>Le contrôle de qualité.</strong> Pour l'étape d'IA, relisez régulièrement un échantillon de résultats, comme décrit dans <a href="/ressources/automatisation-ia-validation-humaine/">Automatisation et IA : où garder une validation humaine ?</a>. Si les erreurs deviennent plus fréquentes, c'est le signe d'une dérive.</li>
+</ul>
+<h2>Le test régulier sur un cas connu</h2>
+<p>Gardez un cas de test, avec des données fictives, dont vous connaissez le résultat attendu : une fausse demande de devis, un faux courriel de réclamation. Faites-le passer dans le scénario à intervalle fixe, et après toute modification d'un outil, puis comparez le résultat à ce qu'il devrait être. C'est la façon la plus simple de savoir que la chaîne fonctionne encore de bout en bout. Marquez ce cas clairement pour qu'il ne soit pas traité comme une vraie demande.</p>
+<h2>Que faire quand une panne survient</h2>
+<ol>
+<li><strong>Arrêter le scénario</strong> s'il risque de produire des erreurs en série, surtout s'il envoie des messages vers l'extérieur.</li>
+<li><strong>Repérer ce qui n'a pas été traité</strong> depuis la panne, à partir de l'historique des exécutions et de la source : formulaire, boîte de réception.</li>
+<li><strong>Traiter ces cas à la main</strong> ou les rejouer une fois le scénario réparé, sans en oublier ni en traiter deux fois.</li>
+<li><strong>Corriger la cause</strong>, pas seulement le symptôme : si une colonne a été renommée, prévenir ceux qui modifient le tableau.</li>
+<li><strong>Noter l'incident</strong> : ce qui s'est passé, comment on l'a vu, ce qui a été fait. Ces notes rendent la panne suivante plus courte.</li>
+</ol>
+<h2>Une personne responsable, et une fiche par scénario</h2>
+<p>Chaque scénario a un responsable nommé, qui reçoit les alertes, fait le test régulier et décide d'arrêter ou de réparer, avec un remplaçant pour les absences. Il tient à jour une fiche par scénario : ce qu'il fait, les outils qu'il relie, les connexions à renouveler et leur échéance, le cas de test, et la procédure à suivre à la main pendant une panne. Cette fiche permet à quelqu'un d'autre de reprendre le scénario quand son créateur change de poste.</p>
+<p>Il est plus simple de poser les alertes et le cas de test au moment où l'on construit le scénario, en suivant la méthode de <a href="/ressources/automatiser-taches-ia/">Automatiser ses tâches avec l'IA</a>, que de les ajouter après une première panne.</p>
+<p>Connecter ses outils, automatiser un processus complet et encadrer l'ensemble par une supervision et des règles claires fait partie de ce que l'on travaille dans la formation <a href="/cerveau-ia/">Cerveau IA</a>, à partir des processus de votre entreprise.</p>`,
+  },
 ];
