@@ -529,3 +529,6 @@ a.t[href]:hover { letter-spacing: .06em !important; }
   .hero-m-tags { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; margin: 16px 0 0; }
   .hero-m-tags span { font-family: 'Poppins', sans-serif; background: #fff; color: #353535; font-size: 13px; padding: 7px 14px; border-radius: 999px; box-shadow: 0 6px 14px -6px rgba(0, 0, 0, .3); letter-spacing: -.02em; }
 }
+
+/* Texte lu par les moteurs et lecteurs d'écran, masqué à l'écran */
+.vh{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;white-space:nowrap!important;border:0!important}

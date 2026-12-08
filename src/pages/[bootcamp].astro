@@ -49,7 +49,7 @@ const g = (prev, bg) => `--prev:${prev};--bg:${bg}`;
     <section class="bc-hero">
       <div class="bc-in">
         <p class="bc-eyebrow">{b.eyebrow}</p>
-        <h1><span class="bc-kw">{b.kw}</span>{b.accroche}</h1>
+        <h1><span class="bc-kw">{b.kw}</span> {b.accroche}</h1>
         <p class="bc-sous">{b.sousTitre}</p>
         <ul class="bc-puces">
           {b.puces.map(([n, l]) => <li><b>{n}</b> {l}</li>)}

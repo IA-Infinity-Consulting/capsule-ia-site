@@ -2,6 +2,7 @@
 import { modules, organisme } from '../data/modules.js';
 import { bootcamps } from '../data/bootcamps.js';
 import { ressources } from '../data/ressources.js';
+import { themes } from '../data/faq.js';
 
 const enTexte = (html) =>
   html
@@ -29,6 +30,11 @@ export function GET({ site }) {
     b.blocs.forEach((bl) => bl.seances.forEach((s) => out.push(`- Séance ${++n} (${bl.nom}) : ${s.titre}. ${s.points.map(([k, v]) => `${k} ${v}`).join(' ')}`)));
     out.push('', 'Questions fréquentes :', '');
     b.faq.forEach((f) => out.push(`Q : ${f.q}`, `R : ${f.r}`, ''));
+  }
+  out.push('## Questions fréquentes sur Capsule IA', '', `Page : ${u('/faq/')}`, '');
+  for (const t of themes) {
+    out.push(`### ${t.titre}`, '');
+    t.questions.forEach((f) => out.push(`Q : ${f.q}`, `R : ${f.r}`, ''));
   }
   out.push('## Guides', '');
   for (const r of ressources) {

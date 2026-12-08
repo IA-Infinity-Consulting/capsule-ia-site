@@ -1,0 +1,83 @@
+---
+import Layout from '../layouts/Layout.astro';
+import EnTete from '../components/EnTete.astro';
+import CtaBand from '../components/CtaBand.astro';
+import { themes } from '../data/faq.js';
+
+const description =
+  "Formation IA en entreprise : durée, financement OPCO, Qualiopi, distanciel, AI Act, choix entre ChatGPT, Claude et Copilot. Les réponses de Capsule IA.";
+const miseAJour = '2026-12-08';
+
+const toutes = themes.flatMap((t) => t.questions);
+const schema = [
+  {
+    '@type': 'FAQPage',
+    name: 'Questions fréquentes sur les formations IA de Capsule IA',
+    url: new URL('/faq/', Astro.site),
+    dateModified: miseAJour,
+    inLanguage: 'fr-FR',
+    about: { '@id': new URL('/#organisme', Astro.site) },
+    mainEntity: toutes.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.r } })),
+  },
+];
+const dateLisible = new Date(miseAJour).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' });
+---
+
+<Layout title="FAQ formation IA en entreprise : durée, prix, OPCO | Capsule IA" description={description} fil="Questions fréquentes" schema={schema}>
+  <EnTete />
+  <main class="lo">
+    <header class="lo-tete">
+      <p class="lo-eyebrow">Questions fréquentes</p>
+      <h1>Formation IA en entreprise&nbsp;: <span>vos questions.</span></h1>
+      <p class="lo-lead">
+        <strong>En bref :</strong> Capsule IA est un organisme de formation à l'intelligence artificielle certifié
+        Qualiopi, basé à Orléans. Il forme les équipes des entreprises françaises à ChatGPT, Claude, Copilot et à
+        l'IA générative, à distance ou sur site, avec des programmes sur mesure finançables par les OPCO et un devis
+        envoyé sous 2 heures.
+      </p>
+      <p class="lo-maj">Mis à jour le <time datetime={miseAJour}>{dateLisible}</time></p>
+      <nav class="lo-sommaire" aria-label="Thèmes">
+        {themes.map((t, i) => <a href={`#theme-${i + 1}`}>{t.titre}</a>)}
+      </nav>
+    </header>
+
+    {themes.map((t, i) => (
+      <section class="lo-bloc" id={`theme-${i + 1}`}>
+        <h2>{t.titre}</h2>
+        <div class="lo-faq">
+          {t.questions.map((f) => (
+            <details open={i === 0}>
+              <summary><h3>{f.q}</h3></summary>
+              <p>{f.r}</p>
+              {f.lien && <p class="lo-lien"><a href={f.lien.href}>{f.lien.texte} →</a></p>}
+            </details>
+          ))}
+        </div>
+      </section>
+    ))}
+  </main>
+  <CtaBand />
+</Layout>
+
+<style>
+  .lo { background: #f6f8ef; color: #1c1712; font-family: 'Poppins', sans-serif; padding: clamp(32px, 5vw, 72px) 20px clamp(40px, 6vw, 80px); }
+  .lo > * { max-width: 920px; margin-inline: auto; }
+  .lo-tete { text-align: center; padding-bottom: clamp(20px, 3vw, 36px); }
+  .lo-eyebrow { margin: 0 0 16px; font-size: 12px; font-weight: 700; letter-spacing: .3em; text-transform: uppercase; color: #c40d60; }
+  h1 { margin: 0; font: 700 clamp(34px, 5.5vw, 66px)/.98 'Inter Variable', Inter, sans-serif; letter-spacing: -.05em; text-wrap: balance; }
+  h1 span { display: inline-block; background: rgba(102, 209, 218, .5); padding: 0 .12em; }
+  .lo-lead { margin: 22px auto 0; max-width: 66ch; font-size: clamp(15px, 1.3vw, 17px); line-height: 1.65; }
+  .lo-maj { margin: 12px 0 0; font-size: 13px; color: #6b645b; }
+  .lo-sommaire { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 22px; }
+  .lo-sommaire a { background: #fff; border: 2px solid #f1e6d2; border-radius: 999px; padding: 8px 14px; font-size: 13px; font-weight: 700; }
+  .lo-sommaire a:hover { border-color: #c40d60; color: #c40d60; }
+  .lo-bloc { background: #fff; border-radius: clamp(24px, 3vw, 36px); padding: clamp(22px, 4vw, 48px); margin-top: 20px; box-shadow: 0 18px 30px -22px rgba(0, 0, 0, .35); scroll-margin-top: 90px; }
+  h2 { margin: 0 0 14px; font: 700 clamp(24px, 3vw, 34px)/1.1 'Inter Variable', Inter, sans-serif; letter-spacing: -.04em; text-wrap: balance; }
+  .lo-faq { display: grid; gap: 10px; }
+  .lo-faq details { background: #fff8ed; border-radius: 16px; padding: 14px 18px; }
+  .lo-faq summary { cursor: pointer; list-style-position: outside; margin-left: 16px; }
+  .lo-faq h3 { display: inline; margin: 0; font: 700 15.5px/1.45 'Poppins', sans-serif; }
+  .lo-faq p { margin: 10px 0 0; line-height: 1.7; font-size: 15px; }
+  .lo-lien a { color: #c40d60; font-weight: 700; font-size: 14px; }
+  @media (max-width: 600px) { .lo { padding-inline: 14px; } .lo-bloc { padding: 20px 16px; } }
+</style>

@@ -1,8 +1,8 @@
 [
  {
   "slug": "bootcamp-claude",
-  "titre": "Bootcamp Claude : mode agentique, Claude Code et agents IA | Capsule IA",
-  "description": "Formation Claude de 16 heures : mode agentique, Claude Code, création d'agents IA et montage vidéo automatisé, avec Wissam Bouakline.",
+  "titre": "Formation Claude (16 h) : Claude Code et agents IA | Capsule IA",
+  "description": "Formation Claude de 16 h : mode agentique, Claude Code, agents IA et automatisation. Organisme certifié Qualiopi, finançable OPCO, devis sous 2 h.",
   "nom": "Bootcamp Claude de A à Z",
   "teaches": [
    "Claude",
@@ -392,8 +392,8 @@
  },
  {
   "slug": "bootcamp-chatgpt",
-  "titre": "Bootcamp ChatGPT : GPT personnalisés, mode agent et Codex | Capsule IA",
-  "description": "Formation ChatGPT de 16 heures : prompts, projets, GPT personnalisés, mode agent, Codex et automatisation, avec Wissam Bouakline.",
+  "titre": "Formation ChatGPT (16 h) : GPT, mode agent, Codex | Capsule IA",
+  "description": "Formation ChatGPT de 16 h : prompts, projets, GPT personnalisés, mode agent et Codex. Organisme certifié Qualiopi, finançable OPCO, devis sous 2 h.",
   "nom": "Bootcamp ChatGPT de A à Z",
   "teaches": [
    "ChatGPT",
@@ -777,8 +777,8 @@
  },
  {
   "slug": "bootcamp-copilot",
-  "titre": "Bootcamp Copilot de A à Z : Microsoft 365 Copilot, agents et Copilot Studio | Capsule IA",
-  "description": "Formation Capsule IA de 16 heures : Microsoft 365 Copilot dans Word, Excel, PowerPoint, Outlook et Teams, agents avec Copilot Studio et automatisation.",
+  "titre": "Formation Copilot Microsoft 365 (16 h) | Capsule IA",
+  "description": "Formation Copilot de 16 h : Microsoft 365 Copilot dans Word, Excel, Outlook et Teams, agents Copilot Studio. Certifié Qualiopi, finançable OPCO.",
   "nom": "Bootcamp Copilot de A à Z",
   "teaches": [
    "Microsoft 365 Copilot",
@@ -1170,8 +1170,8 @@
  },
  {
   "slug": "cerveau-ia",
-  "titre": "Concevoir le cerveau IA de votre entreprise : agents et automatisations | Capsule IA",
-  "description": "Formation Capsule IA de 16 heures : concevez le cerveau IA de votre entreprise — cartographie des processus, agents connectés à vos outils, gouvernance et feuille de route à 90 jours.",
+  "titre": "Formation agents IA et automatisation pour PME | Capsule IA",
+  "description": "Formation de 16 h pour concevoir le cerveau IA de votre PME : processus, agents connectés à vos outils, gouvernance. Certifié Qualiopi, finançable OPCO.",
   "nom": "Concevoir le cerveau IA de votre entreprise",
   "teaches": [
    "Cartographie des processus",
