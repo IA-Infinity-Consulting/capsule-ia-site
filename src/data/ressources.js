@@ -1184,4 +1184,40 @@ export const ressources = [
 <p>Il est plus simple de poser les alertes et le cas de test au moment où l'on construit le scénario, en suivant la méthode de <a href="/ressources/automatiser-taches-ia/">Automatiser ses tâches avec l'IA</a>, que de les ajouter après une première panne.</p>
 <p>Connecter ses outils, automatiser un processus complet et encadrer l'ensemble par une supervision et des règles claires fait partie de ce que l'on travaille dans la formation <a href="/cerveau-ia/">Cerveau IA</a>, à partir des processus de votre entreprise.</p>`,
   },
+  {
+    slug: 'connecter-assistant-ia-outils-precautions',
+    titre: 'Connecter une IA à ses outils : quelles précautions ?',
+    description:
+      "Messagerie, agenda, documents, tableurs : avant de brancher un assistant IA sur ses outils, cinq précautions pour garder la main sur les accès et les actions.",
+    theme: 'Assistants IA',
+    lecture: 5,
+    date: '2026-12-08',
+    module: { href: '/bootcamp-claude/', nom: 'le Bootcamp Claude' },
+    corps: `
+<p>Avant de connecter un assistant IA à votre messagerie, votre agenda, vos documents ou votre tableur, posez-vous trois questions : à quoi lui donnez-vous accès exactement, que peut-il faire sans vous demander, et qui dans l'entreprise a autorisé ce branchement. Donnez le périmètre le plus étroit qui suffit à la tâche, gardez une validation humaine sur toute action irréversible, et notez ce qui est connecté pour pouvoir le retirer.</p>
+<h2>Ce que change un connecteur</h2>
+<p>Sans connexion, un assistant IA ne voit que ce que vous collez dans la conversation. Une fois relié à un outil, il peut aller chercher lui-même un courriel, un dossier partagé, une feuille de calcul, et parfois agir : envoyer un message, créer un rendez-vous, modifier une cellule. C'est ce qui permet de lui confier une tâche de bout en bout plutôt qu'un simple brouillon.</p>
+<p>La contrepartie est double. L'assistant accède à tout ce que la connexion autorise, pas seulement à ce dont la tâche a besoin : un accès à la boîte de réception, c'est aussi les échanges avec les clients, les salariés, le comptable. Et une action faite par l'assistant est faite en votre nom : le destinataire d'un courriel ne voit pas qu'une IA l'a rédigé.</p>
+<h2>Cinq précautions avant de brancher</h2>
+<ol>
+<li><strong>Lire ce que l'autorisation accorde.</strong> L'écran d'autorisation indique si l'accès est en lecture seule ou s'il permet d'écrire, d'envoyer ou de supprimer. La différence entre « consulter l'agenda » et « gérer l'agenda » est exactement celle qui compte.</li>
+<li><strong>Donner le périmètre le plus étroit.</strong> Un dossier dédié plutôt que tout l'espace de stockage, un agenda de travail plutôt que l'ensemble des calendriers, une étiquette de messagerie plutôt que toute la boîte.</li>
+<li><strong>Utiliser un compte professionnel.</strong> La connexion se fait depuis le compte de l'entreprise, avec l'outil d'IA qu'elle a retenu, jamais depuis un compte personnel. Les règles décrites dans <a href="/ressources/charte-usage-ia-entreprise/">Charte d'usage de l'IA : que doit-elle contenir ?</a> s'appliquent aussi aux connecteurs.</li>
+<li><strong>Garder la main sur les actions irréversibles.</strong> Envoyer, supprimer, publier, payer : demandez à l'assistant de préparer et de vous montrer, pas d'exécuter. La façon de fixer ces limites dans le brief est détaillée dans <a href="/ressources/deleguer-tache-agent-ia/">Déléguer une tâche à un agent IA : comment la briefer ?</a>.</li>
+<li><strong>Penser aux données des autres.</strong> Une boîte de réception ou un dossier partagé contient des informations sur des clients, des salariés, des fournisseurs, qui n'ont pas choisi qu'un outil d'IA les lise. Avant de connecter une telle source, vérifiez avec la personne qui suit le RGPD dans votre entreprise ce que l'outil retenu fait de ces données.</li>
+</ol>
+<h2>Un exemple de périmètre bien posé</h2>
+<p>Une assistante de direction veut un point hebdomadaire sur les demandes reçues. Plutôt que d'ouvrir toute la messagerie, elle applique une étiquette « demandes » aux courriels concernés, connecte l'assistant à cette étiquette seulement, en lecture, et lui demande un tableau récapitulatif qu'elle relit. Les réponses, elle les envoie elle-même à partir des brouillons proposés.</p>
+<h2>Tenir à jour ce qui est connecté</h2>
+<ul>
+<li><strong>Noter chaque connexion</strong> : quel outil, quel compte, quel périmètre, quel droit, pour quelle tâche. Une simple liste suffit, tenue par le <a href="/ressources/referent-ia-entreprise-role/">référent IA</a> s'il en existe un.</li>
+<li><strong>Revoir les autorisations régulièrement</strong> : les outils comme les assistants permettent de consulter les applications connectées et de retirer celles qui ne servent plus.</li>
+<li><strong>Retirer les accès au départ d'un collaborateur</strong>, comme pour tout autre outil, et quand une tâche n'est plus confiée à l'assistant.</li>
+<li><strong>Prévoir le cas d'une erreur</strong> : savoir où retrouver l'historique des actions et comment revenir en arrière si un message est parti ou un fichier a été modifié.</li>
+</ul>
+<h2>Commencer petit</h2>
+<p>Connectez d'abord une seule source, en lecture, pour une tâche précise dont vous pouvez vérifier le résultat. Quand le fonctionnement vous convient, élargissez à une seconde source ou à des actions encadrées.</p>
+<p>Connecter un assistant à ses outils, lui confier une tâche longue et sécuriser ses accès font partie de ce que l'on pratique dans le <a href="/bootcamp-claude/">Bootcamp Claude</a>, comme dans le <a href="/bootcamp-chatgpt/">Bootcamp ChatGPT</a>, à partir de vos outils et de vos tâches réelles.</p>
+<p class="note">Cet article donne une information générale et ne constitue pas un conseil juridique.</p>`,
+  },
 ];
