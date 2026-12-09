@@ -1220,4 +1220,47 @@ export const ressources = [
 <p>Connecter un assistant à ses outils, lui confier une tâche longue et sécuriser ses accès font partie de ce que l'on pratique dans le <a href="/bootcamp-claude/">Bootcamp Claude</a>, comme dans le <a href="/bootcamp-chatgpt/">Bootcamp ChatGPT</a>, à partir de vos outils et de vos tâches réelles.</p>
 <p class="note">Cet article donne une information générale et ne constitue pas un conseil juridique.</p>`,
   },
+  {
+    slug: 'ia-immobilier-agence-usages',
+    titre: 'IA et immobilier : quels usages pour une agence ?',
+    description:
+      "Annonces, réponses aux demandes, comptes rendus de visite, suivi des vendeurs : les usages utiles de l'IA dans une agence immobilière et les limites à garder.",
+    theme: 'IA & Métiers',
+    lecture: 5,
+    date: '2026-12-10',
+    module: { href: '/metiers/', nom: 'la formation IA & Métiers' },
+    corps: `
+<p>Dans une agence immobilière, l'IA générative aide surtout à écrire : une annonce à partir de notes de visite, une réponse à une demande d'acquéreur, un compte rendu pour le vendeur, une explication d'étape pour un client qui découvre la démarche. Elle ne connaît ni le bien, ni le marché local, ni les règles de la profession : les caractéristiques, les prix et les mentions obligatoires restent vérifiés par le négociateur.</p>
+<h2>Ce que l'IA fait bien, ce qui reste le métier de l'agent</h2>
+<p>Un assistant IA est à l'aise avec le texte : structurer des notes, adapter un ton, résumer un échange, reformuler une explication technique. Il ne visite pas le bien et ne sait que ce que vous lui transmettez. Laissé sans cadre, il a tendance à embellir : une vue « dégagée », un quartier « recherché », un état « impeccable ». Dans une annonce, une formulation flatteuse mais inexacte crée une déception à la visite.</p>
+<h2>Six usages concrets</h2>
+<ul>
+<li><strong>Rédiger une annonce.</strong> À partir de vos notes de visite, obtenir un texte clair et structuré, pièce par pièce, que vous relisez ensuite point par point.</li>
+<li><strong>Décliner une annonce.</strong> Une version longue pour le site de l'agence, une version courte pour une publication, un texte de vitrine.</li>
+<li><strong>Répondre aux demandes entrantes.</strong> Préparer un brouillon de réponse à un acquéreur ou à un locataire potentiel : accusé de réception, informations disponibles, proposition de créneaux de visite.</li>
+<li><strong>Rendre compte au vendeur.</strong> Transformer vos notes après une série de visites en un compte rendu régulier : nombre de visites, retours des visiteurs, points à discuter.</li>
+<li><strong>Expliquer les étapes d'une vente ou d'une location.</strong> Préparer un document simple pour un client qui achète pour la première fois, à faire relire par la personne compétente de l'agence.</li>
+<li><strong>Préparer un rendez-vous d'estimation.</strong> Lister les questions à poser au propriétaire et les documents à lui demander, selon le type de bien.</li>
+</ul>
+<h2>Un exemple de consigne</h2>
+<p>« Je suis négociateur dans une agence immobilière. Voici mes notes de visite pour un appartement : [surface, pièces, étage, état, équipements, sans adresse ni nom du propriétaire]. Rédige une annonce de douze lignes au plus, au ton sobre et précis. Utilise uniquement les informations de mes notes : n'ajoute aucun qualificatif sur la vue, le quartier ou l'état que je n'ai pas indiqué. N'écris ni prix ni mention réglementaire, je les ajouterai moi-même. Signale ce qui manque dans mes notes pour une annonce complète. »</p>
+<p>La consigne fixe deux limites : l'assistant met en forme sans rien inventer, et les obligations de l'agence restent l'affaire du négociateur.</p>
+<h2>Les règles à garder</h2>
+<ul>
+<li><strong>Vérifier chaque caractéristique.</strong> Surface, nombre de pièces, étage, charges, équipements : relisez l'annonce en la comparant à votre dossier. Les contrôles utiles sont détaillés dans <a href="/ressources/verifier-reponse-ia/">Comment vérifier une réponse d'IA</a>.</li>
+<li><strong>Ne pas confier à l'IA les mentions obligatoires.</strong> Ce qu'une annonce, un mandat ou un bail doit comporter se vérifie auprès de votre fédération professionnelle, de votre service juridique ou de votre conseil, pas dans la réponse d'un assistant.</li>
+<li><strong>Protéger les informations des clients.</strong> Noms, coordonnées, situation familiale ou financière des vendeurs, acquéreurs et locataires ne vont pas dans un outil non autorisé par l'agence. La méthode pour <a href="/ressources/anonymiser-document-avant-ia/">anonymiser un document avant de le confier à l'IA</a> s'applique bien aux notes de visite et aux dossiers.</li>
+<li><strong>Garder les décisions sur les personnes.</strong> Le choix d'un locataire ou d'un acquéreur, ou l'appréciation d'un dossier, ne se délègue pas à un assistant IA.</li>
+<li><strong>Ne pas présenter un visuel retouché comme réel.</strong> Si une image a été modifiée ou générée, l'acquéreur doit pouvoir le savoir.</li>
+</ul>
+<h2>Par où commencer</h2>
+<ol>
+<li><strong>Choisir une tâche d'écriture fréquente</strong>, par exemple les annonces ou les comptes rendus aux vendeurs.</li>
+<li><strong>Rassembler deux ou trois textes de l'agence</strong> dont le ton convient, pour les donner en exemple.</li>
+<li><strong>Tester sur un bien déjà vendu</strong> et comparer le résultat avec l'annonce publiée à l'époque.</li>
+<li><strong>Partager la consigne qui fonctionne</strong> avec l'équipe, accompagnée des points à vérifier.</li>
+</ol>
+<p>Ces usages se travaillent à partir des documents et des situations de votre agence dans la formation <a href="/metiers/">IA &amp; Métiers</a>, dont le programme est construit sur mesure.</p>
+<p class="note">Cet article donne une information générale et ne constitue pas un conseil juridique.</p>`,
+  },
 ];
