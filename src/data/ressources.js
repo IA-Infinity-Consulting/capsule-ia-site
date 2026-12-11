@@ -1263,4 +1263,46 @@ export const ressources = [
 <p>Ces usages se travaillent à partir des documents et des situations de votre agence dans la formation <a href="/metiers/">IA &amp; Métiers</a>, dont le programme est construit sur mesure.</p>
 <p class="note">Cet article donne une information générale et ne constitue pas un conseil juridique.</p>`,
   },
+  {
+    slug: 'ameliorer-reponse-ia-decevante',
+    titre: "Réponse d'IA décevante : comment l'améliorer ?",
+    description:
+      "Trouver ce qui manquait, demander une correction précise, changer un point à la fois, repartir de zéro : la méthode pour améliorer une réponse d'IA.",
+    theme: 'Acculturation IA',
+    lecture: 5,
+    date: '2026-12-11',
+    module: { href: '/acculturation/', nom: 'la formation Acculturation IA' },
+    corps: `
+<p>Quand une réponse d'IA déçoit, ne reposez pas la même question avec d'autres mots : cherchez d'abord ce qui manquait à la consigne (le contexte, l'objectif, la matière ou le format), puis demandez une correction précise, un point à la fois. Si l'échange tourne en rond, repartez d'une nouvelle conversation avec une consigne complète.</p>
+<h2>Commencer par un diagnostic</h2>
+<p>Une réponse décevante a souvent une cause que l'on retrouve dans la demande. Avant de relancer, regardez ce qui ne va pas :</p>
+<ul>
+<li><strong>Elle est hors sujet.</strong> L'objectif n'était pas assez clair : l'assistant a répondu à une autre question que la vôtre.</li>
+<li><strong>Elle est générique.</strong> Il manquait le contexte ou la matière : sans vos notes, vos chiffres ou votre situation, l'assistant comble avec des généralités.</li>
+<li><strong>Elle n'a pas la bonne forme.</strong> Trop longue, trop formelle, mal structurée : le format attendu n'était pas indiqué.</li>
+<li><strong>Elle contient des erreurs.</strong> Le problème est alors différent : il faut vérifier et corriger, pas seulement reformuler.</li>
+</ul>
+<p>Ces cas correspondent aux quatre éléments décrits dans <a href="/ressources/rediger-un-bon-prompt/">Comment rédiger un bon prompt</a>. Le diagnostic indique donc ce qu'il faut ajouter.</p>
+<h2>Demander une correction précise</h2>
+<p>« Ce n'est pas ça » ou « Refais » laissent l'assistant deviner ce qui ne convient pas. Une relance utile dit ce qu'il faut changer et ce qu'il faut garder :</p>
+<ul>
+<li><strong>Nommer le problème.</strong> « Le deuxième paragraphe répète le premier, supprime-le. »</li>
+<li><strong>Apporter ce qui manquait.</strong> « Le destinataire est un client mécontent qui attend une réponse depuis trois semaines, pas un prospect. »</li>
+<li><strong>Fixer une contrainte vérifiable.</strong> « Huit lignes au plus », « trois points, pas davantage ».</li>
+<li><strong>Dire ce qui convient.</strong> « Garde le ton et la conclusion, change seulement l'ordre des arguments. » Sinon, l'assistant risque de tout réécrire et de perdre ce qui était bon.</li>
+</ul>
+<h2>Un changement à la fois</h2>
+<p>Demander en une seule relance de raccourcir, de changer le ton, d'ajouter un exemple et de reformuler la fin rend le résultat difficile à juger : si la nouvelle version ne convient pas, on ne sait pas quelle demande a posé problème. Avancez par étapes, en réglant le fond (le contenu, les arguments) avant la forme (la longueur, le ton, la mise en page).</p>
+<h2>Faire travailler l'assistant sur la demande</h2>
+<p>Deux relances aident quand on ne sait pas soi-même ce qui manque :</p>
+<ul>
+<li><strong>Lui demander ses questions.</strong> « Avant de réécrire, pose-moi les questions dont tu as besoin pour faire mieux. » Les questions font souvent apparaître l'information oubliée.</li>
+<li><strong>Lui demander plusieurs pistes.</strong> « Propose trois versions courtes, avec des angles différents. » Choisir entre des propositions est plus facile que décrire un résultat que l'on n'a pas encore vu.</li>
+</ul>
+<p>Quand c'est la forme qui résiste, un exemple du résultat attendu vaut souvent mieux qu'une longue explication : voir <a href="/ressources/donner-exemples-ia-prompt/">Donner des exemples à l'IA</a>.</p>
+<h2>Savoir repartir de zéro</h2>
+<p>Après de nombreuses relances, une conversation accumule des consignes qui se contredisent parfois, et des éléments de versions abandonnées peuvent réapparaître. Si les réponses tournent en rond, ouvrez une nouvelle conversation avec une consigne complète, qui reprend ce que l'échange vous a appris : le contexte, l'objectif, la matière, le format et les erreurs à éviter. Gardez cette consigne : la prochaine fois, elle vous fera gagner les premiers allers-retours.</p>
+<h2>Garder la relecture</h2>
+<p>Une version améliorée n'est pas une version vérifiée. En la retravaillant, l'assistant peut avoir supprimé une information juste ou introduit une erreur. Relisez la version finale en la comparant à vos notes, en particulier les chiffres, les noms et les engagements. Diagnostiquer une réponse, relancer l'échange et contrôler le résultat se pratiquent sur des cas réels dans la formation <a href="/acculturation/">Acculturation IA</a>.</p>`,
+  },
 ];
