@@ -1305,4 +1305,47 @@ export const ressources = [
 <h2>Garder la relecture</h2>
 <p>Une version améliorée n'est pas une version vérifiée. En la retravaillant, l'assistant peut avoir supprimé une information juste ou introduit une erreur. Relisez la version finale en la comparant à vos notes, en particulier les chiffres, les noms et les engagements. Diagnostiquer une réponse, relancer l'échange et contrôler le résultat se pratiquent sur des cas réels dans la formation <a href="/acculturation/">Acculturation IA</a>.</p>`,
   },
+  {
+    slug: 'apres-formation-ia-ancrer-acquis',
+    titre: 'Après une formation IA : comment faire durer les acquis ?',
+    description:
+      "Tâches choisies, temps de pratique, consignes partagées, point d'étape : comment faire en sorte qu'une formation IA change vraiment le travail de l'équipe.",
+    theme: 'Conduite du changement',
+    lecture: 5,
+    date: '2026-12-12',
+    module: { href: '/acculturation/', nom: 'la formation Acculturation IA' },
+    corps: `
+<p>Pour qu'une formation IA laisse des traces, organisez la suite avant même la dernière séance : chaque participant repart avec une ou deux tâches précises sur lesquelles utiliser l'IA dès la semaine suivante, du temps est prévu pour pratiquer, les consignes qui fonctionnent sont partagées et un point d'étape est fixé quelques semaines plus tard. Sans cette suite, les habitudes d'avant reprennent vite le dessus.</p>
+<h2>Pourquoi les acquis s'effacent</h2>
+<p>Une formation donne une méthode et de premiers essais réussis. De retour au poste, l'agenda reprend sa place : la tâche urgente se fait à l'ancienne, parce que c'est plus rapide la première fois. Plus le premier usage au poste tarde, plus il est facile de ne jamais s'y mettre. Les obstacles sont souvent très concrets : un accès à l'outil qui manque, une règle d'usage floue, une première réponse décevante et personne à qui poser la question.</p>
+<h2>Avant la fin de la formation : un engagement concret</h2>
+<p>Demandez à chaque participant de noter, pendant la dernière séance :</p>
+<ul>
+<li><strong>Une ou deux tâches de sa semaine</strong> sur lesquelles il utilisera l'assistant : un compte rendu, une relance, une synthèse.</li>
+<li><strong>La consigne qu'il compte utiliser</strong>, déjà testée pendant la formation.</li>
+<li><strong>Ce qui pourrait l'en empêcher</strong> : un accès, une autorisation, un doute sur les informations qu'il peut transmettre.</li>
+</ul>
+<p>Les obstacles repérés à ce moment se lèvent avant le retour au poste, pas plusieurs semaines plus tard.</p>
+<h2>Les premières semaines : pratiquer sur le vrai travail</h2>
+<ol>
+<li><strong>Vérifier les accès.</strong> Chacun dispose de l'outil autorisé par l'entreprise et sait ce qu'il peut y mettre.</li>
+<li><strong>Réserver du temps.</strong> Un nouvel usage est plus lent au début. Un créneau court et régulier pour essayer sur une tâche réelle évite de toujours remettre à plus tard.</li>
+<li><strong>S'en tenir aux tâches choisies.</strong> Mieux vaut deux usages installés que dix essayés une seule fois.</li>
+<li><strong>Garder la relecture.</strong> Les réflexes de vérification appris en formation s'appliquent dès le premier document qui sort de l'entreprise.</li>
+</ol>
+<h2>Partager ce qui fonctionne</h2>
+<p>Les consignes efficaces trouvées par les uns servent aux autres. Rassemblez-les dans un document commun, rangé par tâche, avec le point à vérifier dans la réponse : la méthode est détaillée dans <a href="/ressources/bibliotheque-prompts-equipe/">Créer une bibliothèque de prompts d'équipe</a>. Quelques minutes en réunion d'équipe pour montrer un essai réussi, ou un échec et la façon dont il a été corrigé, entretiennent l'usage sans demander de longues séances.</p>
+<p>Une personne identifiée pour répondre aux questions du quotidien aide aussi à ne pas abandonner au premier blocage, qu'il s'agisse d'une consigne qui ne donne rien ou d'un doute sur ce qu'il est permis de transmettre à l'outil.</p>
+<h2>Faire un point quelques semaines après</h2>
+<p>Réunissez les participants et posez trois questions simples :</p>
+<ul>
+<li><strong>Pour quelles tâches utilisez-vous l'IA aujourd'hui ?</strong> Ces usages méritent d'être partagés plus largement.</li>
+<li><strong>Qu'avez-vous abandonné, et pourquoi ?</strong> Un usage peu utile se laisse de côté ; un usage bloqué par un accès ou une règle demande une décision.</li>
+<li><strong>De quoi auriez-vous besoin pour aller plus loin ?</strong> Un approfondissement, une règle plus claire, un autre outil.</li>
+</ul>
+<p>Les réponses indiquent ce qu'il faut ajuster, et parfois qu'un complément est utile, par exemple sur les usages propres à un métier ou sur les règles de protection des données.</p>
+<h2>Le rôle du manager</h2>
+<p>La suite d'une formation dépend beaucoup de l'encadrement. Un manager qui demande comment l'outil a été utilisé, qui accepte qu'un premier essai prenne plus de temps et qui montre ses propres usages, y compris ce qu'il a dû corriger, rend la pratique légitime. Les autres leviers sont décrits dans <a href="/ressources/faire-adopter-ia-equipe/">Faire adopter l'IA par son équipe</a>.</p>
+<p>Les exercices les plus faciles à reprendre au poste sont ceux qui portent déjà sur les tâches des participants : c'est le parti pris de la formation <a href="/acculturation/">Acculturation IA</a>, construite à partir des situations de travail de vos équipes.</p>`,
+  },
 ];
