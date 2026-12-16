@@ -1,0 +1,66 @@
+---
+import Layout from '../layouts/Layout.astro';
+import EnTete from '../components/EnTete.astro';
+---
+
+<Layout
+  title="Mentions légales | Capsule IA"
+  description="Mentions légales du site capsuleia.fr : éditeur, directeur de la publication, hébergeur, déclaration d'activité et certification Qualiopi de Capsule IA."
+  fil="Mentions légales"
+>
+  <EnTete />
+  <main class="pc">
+    <article>
+      <h1>Mentions légales</h1>
+      <p class="pc-maj">Dernière mise à jour : 16 décembre 2026</p>
+
+      <h2>Éditeur du site</h2>
+      <p>
+        Le site www.capsuleia.fr est édité par Capsule IA, société par actions simplifiée au capital de 1 000 €,
+        dont le siège est situé 25 rue Romain Rolland, 45100 Orléans.<br>
+        SIREN 989 531 116 · SIRET 989 531 116 00014 · TVA intracommunautaire FR25989531116.<br>
+        Contact : <a href="mailto:contact@capsuleia.fr">contact@capsuleia.fr</a> · 06 21 00 58 94.
+      </p>
+
+      <h2>Organisme de formation</h2>
+      <p>
+        Déclaration d'activité enregistrée sous le numéro 24450461545. Cet enregistrement ne vaut pas agrément de l'État.<br>
+        Capsule IA est certifiée Qualiopi au titre des actions de formation (certificat CAPCERT n° CAP2263, valable jusqu'au 23 février 2029).
+      </p>
+
+      <h2>Directeur de la publication</h2>
+      <p>Faouzi FIEVE, dirigeant de Capsule IA.</p>
+
+      <h2>Hébergeur</h2>
+      <p>
+        Netlify, Inc., 512 2nd Street, Suite 200, San Francisco, CA 94107, États-Unis (www.netlify.com).<br>
+        Les données du site sont hébergées en France (région Paris).
+      </p>
+
+      <h2>Données personnelles</h2>
+      <p>
+        Les données transmises via ce site servent uniquement à répondre à vos demandes et au suivi de nos formations.
+        Elles ne sont ni vendues ni cédées à des tiers. Conformément au RGPD, vous pouvez exercer vos droits d'accès,
+        de rectification, d'effacement et d'opposition en écrivant à <a href="mailto:contact@capsuleia.fr">contact@capsuleia.fr</a>,
+        et adresser une réclamation à la CNIL (www.cnil.fr). Pour le détail des traitements et des cookies, consultez notre
+        page <a href="/confidentialite/">Confidentialité et cookies</a>.
+      </p>
+
+      <h2>Propriété intellectuelle</h2>
+      <p>
+        L'ensemble des contenus de ce site (textes, visuels, logos, vidéos) est la propriété de Capsule IA, sauf mention contraire.
+        Toute reproduction ou réutilisation sans autorisation écrite préalable est interdite.
+      </p>
+    </article>
+  </main>
+</Layout>
+
+<style>
+  .pc { background: #fff8ed; color: #1c1712; font-family: 'Poppins', sans-serif; padding: clamp(40px, 6vw, 80px) 20px clamp(60px, 8vw, 110px); }
+  article { max-width: 720px; margin: 0 auto; font-size: 16px; line-height: 1.7; }
+  h1 { margin: 0; font: 700 clamp(34px, 5vw, 56px)/1 'Inter Variable', Inter, sans-serif; letter-spacing: -.049em; }
+  .pc-maj { margin: 12px 0 0; font-size: 13px; color: #5a544d; }
+  h2 { margin: 36px 0 10px; font: 700 clamp(20px, 2.4vw, 26px)/1.15 'Inter Variable', Inter, sans-serif; letter-spacing: -.03em; }
+  p { margin: 0 0 14px; }
+  a { color: #c40d60; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
+</style>
