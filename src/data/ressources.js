@@ -1348,4 +1348,46 @@ export const ressources = [
 <p>La suite d'une formation dépend beaucoup de l'encadrement. Un manager qui demande comment l'outil a été utilisé, qui accepte qu'un premier essai prenne plus de temps et qui montre ses propres usages, y compris ce qu'il a dû corriger, rend la pratique légitime. Les autres leviers sont décrits dans <a href="/ressources/faire-adopter-ia-equipe/">Faire adopter l'IA par son équipe</a>.</p>
 <p>Les exercices les plus faciles à reprendre au poste sont ceux qui portent déjà sur les tâches des participants : c'est le parti pris de la formation <a href="/acculturation/">Acculturation IA</a>, construite à partir des situations de travail de vos équipes.</p>`,
   },
+  {
+    slug: 'ia-dirigeant-pme-usages',
+    titre: 'IA pour un dirigeant de PME : quels usages au quotidien ?',
+    description:
+      "Préparer une décision, comparer des options, rédiger un message important, se préparer à un échange difficile : les usages de l'IA utiles à un dirigeant.",
+    theme: 'IA & Métiers',
+    lecture: 5,
+    date: '2026-12-18',
+    module: { href: '/metiers/', nom: 'la formation IA & Métiers' },
+    corps: `
+<p>Un dirigeant de PME utilise un assistant IA pour préparer ses décisions, pas pour les prendre à sa place : mettre de l'ordre dans un dossier, comparer des options, rédiger les messages importants et se préparer aux échanges difficiles. L'outil ne connaît ni son marché, ni ses équipes, ni ses comptes, sauf si on les lui fournit. La décision, comme le message qui part sous son nom, reste de la responsabilité du dirigeant.</p>
+<h2>Six usages concrets</h2>
+<ul>
+<li><strong>Préparer une réunion de direction.</strong> À partir de vos notes, obtenir un ordre du jour, la liste des sujets à trancher et les questions à poser à chaque responsable.</li>
+<li><strong>Comparer des options.</strong> Demander un tableau pour deux ou trois scénarios (recruter, sous-traiter, reporter un investissement) avec, pour chacun, l'objectif visé, les hypothèses à valider et les risques. Les hypothèses et les chiffres doivent venir de vous.</li>
+<li><strong>Tester un raisonnement.</strong> Faire présenter les objections les plus solides à un projet avant de le lancer. Cet exercice révèle souvent un point non vérifié.</li>
+<li><strong>Rédiger une communication importante.</strong> Une annonce de changement d'organisation ou un courrier à un partenaire se prépare en quelques versions, que vous corrigez ensuite mot à mot.</li>
+<li><strong>Se préparer à un échange difficile.</strong> Décrire la situation sans nom ni détail identifiant, puis demander les formulations possibles et les questions que l'interlocuteur pourrait poser.</li>
+<li><strong>Résumer un document long.</strong> Un rapport d'activité ou un contrat fournisseur donne ses points essentiels ; demandez le passage du texte sur lequel chaque point s'appuie pour le vérifier.</li>
+</ul>
+<h2>Un exemple de consigne</h2>
+<p>« Je dirige une PME de services. Je dois décider s'il faut recruter un commercial ou renforcer l'équipe existante. Voici mes notes, sans nom de salarié ni donnée personnelle : [coller les notes]. Présente les deux options dans un tableau : objectif poursuivi, hypothèses à valider, risques, questions restées ouvertes. Ne recommande rien : je veux voir clair avant de décider. »</p>
+<p>La consigne donne le contexte, l'objectif et le format, et fixe une limite claire : l'assistant met en forme la réflexion sans trancher.</p>
+<h2>Les limites à garder en tête</h2>
+<ul>
+<li><strong>Des hypothèses qui ne sont pas les vôtres.</strong> Sans vos chiffres, l'assistant travaille sur des suppositions. Demandez-lui de signaler chaque hypothèse qu'il a dû faire.</li>
+<li><strong>Des informations sensibles.</strong> Données de salariés ou de clients, conditions de négociation : elles ne vont que dans un outil autorisé par l'entreprise, et seulement si la tâche l'exige. Les <a href="/ressources/ia-rgpd-reflexes-entreprise/">réflexes RGPD avant d'utiliser un assistant IA</a> valent aussi pour le dirigeant.</li>
+<li><strong>Le juridique et le financier restent du ressort des spécialistes.</strong> L'assistant peut expliquer une notion ou formuler une question pour votre expert-comptable ou votre avocat, pas remplacer leur avis.</li>
+<li><strong>Une analyse convaincante n'est pas forcément exacte.</strong> Les contrôles décrits dans <a href="/ressources/verifier-reponse-ia/">comment vérifier une réponse d'IA</a> s'appliquent aussi aux raisonnements.</li>
+</ul>
+<h2>Ce qui reste la décision du dirigeant</h2>
+<p>Trois éléments ne se délèguent pas à un assistant : choisir les critères de la décision, la porter devant l'équipe et les partenaires, et connaître la réalité de l'entreprise. Un message rédigé avec l'aide de l'IA doit aussi ressembler à celui qui le signe. Relisez-le à voix haute et retirez les formules qui ne vous ressemblent pas.</p>
+<h2>Par où commencer</h2>
+<ol>
+<li><strong>Choisir un usage récurrent sans donnée sensible</strong>, par exemple la préparation des réunions de direction.</li>
+<li><strong>Tester sur une décision passée</strong> dont vous connaissez l'issue, pour voir ce que l'outil aurait fait ressortir.</li>
+<li><strong>Garder les consignes qui fonctionnent</strong> dans un fichier que vous reprendrez à chaque occasion.</li>
+<li><strong>Partager ensuite la méthode avec vos responsables</strong>, une fois les règles de l'entreprise claires.</li>
+</ol>
+<p>Pour organiser ces usages à l'échelle de l'équipe, voir <a href="/ressources/recenser-usages-ia-entreprise/">comment recenser les usages de l'IA en entreprise</a>. Les usages par fonction sont travaillés dans la formation <a href="/metiers/">IA &amp; Métiers</a>, à partir de votre activité.</p>
+<p class="note">Cet article donne une information générale et ne constitue pas un conseil juridique.</p>`,
+  },
 ];
