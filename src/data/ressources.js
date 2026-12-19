@@ -1390,4 +1390,44 @@ export const ressources = [
 <p>Pour organiser ces usages à l'échelle de l'équipe, voir <a href="/ressources/recenser-usages-ia-entreprise/">comment recenser les usages de l'IA en entreprise</a>. Les usages par fonction sont travaillés dans la formation <a href="/metiers/">IA &amp; Métiers</a>, à partir de votre activité.</p>
 <p class="note">Cet article donne une information générale et ne constitue pas un conseil juridique.</p>`,
   },
+  {
+    slug: 'taches-repetitives-confier-ia',
+    titre: "Tâches répétitives : lesquelles confier à l'IA ?",
+    description:
+      "Relevé d'une semaine, cinq questions de tri, trois familles de tâches : la méthode pour repérer les tâches répétitives à confier à l'IA dans une PME.",
+    theme: 'Automatisation',
+    lecture: 5,
+    date: '2026-12-19',
+    module: { href: '/cerveau-ia/', nom: 'la formation Cerveau IA' },
+    corps: `
+<p>Pour repérer les tâches répétitives à confier à l'IA, tenez pendant une ou deux semaines un relevé simple de ce que chacun fait et refait : la tâche, sa fréquence, le temps qu'elle prend et les informations qu'elle manipule. Retenez ensuite celles qui reviennent souvent, suivent toujours les mêmes règles et donnent un résultat facile à vérifier. Celles qui demandent un jugement, concernent une personne ou engagent l'entreprise restent à l'humain, même si l'IA peut aider à les préparer.</p>
+<h2>Tenir un relevé pendant une à deux semaines</h2>
+<p>Les tâches répétitives sont rarement visibles : elles prennent quelques minutes, plusieurs fois par jour, et personne ne les compte. Demandez à chacun de noter, au fil de la journée, les tâches qu'il a l'impression d'avoir déjà faites la veille. Un tableau partagé à cinq colonnes suffit :</p>
+<ul>
+<li><strong>La tâche</strong>, en une phrase : « reporter les demandes du formulaire dans le tableau de suivi ».</li>
+<li><strong>La fréquence</strong> : plusieurs fois par jour, chaque semaine, chaque mois.</li>
+<li><strong>Le temps</strong> passé à chaque fois, même approximatif.</li>
+<li><strong>Les outils</strong> traversés : messagerie, tableur, logiciel de gestion.</li>
+<li><strong>Les informations</strong> manipulées, en particulier les données de clients ou de salariés.</li>
+</ul>
+<p>Précisez que le relevé sert à alléger le travail, pas à le mesurer : une équipe qui se sent surveillée note moins, ou autrement. La démarche rejoint celle du <a href="/ressources/recenser-usages-ia-entreprise/">recensement des usages de l'IA en entreprise</a> : comprendre d'abord, décider ensuite.</p>
+<h2>Cinq questions pour trier</h2>
+<p>Passez ensuite chaque ligne au crible de cinq questions. Plus la tâche obtient de « oui », plus elle est candidate.</p>
+<ol>
+<li><strong>Revient-elle souvent ?</strong> Une tâche quotidienne de cinq minutes, répétée dans toute l'équipe, pèse plus qu'une tâche mensuelle d'une heure.</li>
+<li><strong>Suit-elle toujours les mêmes règles ?</strong> Si vous pouvez l'expliquer à un nouveau collègue en quelques phrases, une IA ou un scénario peut suivre les mêmes consignes. Si « ça dépend » revient à chaque étape, la tâche demande un jugement.</li>
+<li><strong>Le résultat se vérifie-t-il facilement ?</strong> Une ligne ajoutée dans un tableau ou un courriel classé : l'erreur se voit et se corrige. Une synthèse qui sert à décider, beaucoup moins vite.</li>
+<li><strong>Les informations peuvent-elles sortir de l'outil habituel ?</strong> Des données personnelles ou confidentielles limitent le choix des outils, et excluent la tâche tant qu'un outil autorisé par l'entreprise n'est pas en place.</li>
+<li><strong>Une erreur coûterait-elle cher ?</strong> Un envoi à un client, un paiement, une décision sur une personne : l'IA peut préparer l'étape, mais une personne valide avant qu'elle ne s'exécute.</li>
+</ol>
+<h2>Trois familles de tâches</h2>
+<ul>
+<li><strong>À confier à un assistant, à la demande.</strong> Les tâches de rédaction ou de mise en forme qui changent un peu à chaque fois : un compte rendu, une relance, une réponse à une question fréquente. Une bonne consigne, partagée avec l'équipe, suffit souvent.</li>
+<li><strong>À automatiser dans un scénario.</strong> Les enchaînements identiques entre plusieurs outils, déclenchés par un événement : un formulaire reçu, un courriel qui arrive, une échéance qui approche. C'est le domaine des plateformes d'automatisation, présentées dans <a href="/ressources/automatiser-taches-ia/">Automatiser ses tâches avec l'IA</a>.</li>
+<li><strong>À garder, ou à repenser.</strong> Les tâches qui demandent un jugement, concernent une personne ou engagent l'entreprise. Certaines méritent une autre question : faut-il vraiment les faire ? Un rapport que personne ne lit se supprime, il ne s'automatise pas.</li>
+</ul>
+<h2>Choisir la première tâche</h2>
+<p>Ne commencez pas par la tâche qui ferait gagner le plus de temps, mais par celle qui réunit un gain visible, des règles simples et un faible risque d'erreur. Un premier succès donne confiance à l'équipe ; un échec sur un cas complexe décourage pour longtemps. Décrivez la tâche retenue étape par étape, telle qu'elle est faite aujourd'hui, avant de toucher à un outil : cette description servira de cahier des charges et de base pour les tests.</p>
+<p>Les tâches répétitives se déplacent : une automatisation en fait disparaître une et en crée parfois une autre, comme la relecture de ses résultats. Une question en réunion d'équipe, « qu'avez-vous refait cette semaine ? », garde la liste à jour. Inventorier ce qui se répète, mesurer le temps récupérable et prioriser par gain et faisabilité est la première étape de la formation <a href="/cerveau-ia/">Cerveau IA</a>, qui part des processus réels de votre entreprise.</p>`,
+  },
 ];
