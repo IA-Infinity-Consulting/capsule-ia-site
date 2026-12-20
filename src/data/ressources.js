@@ -1430,4 +1430,45 @@ export const ressources = [
 <p>Ne commencez pas par la tâche qui ferait gagner le plus de temps, mais par celle qui réunit un gain visible, des règles simples et un faible risque d'erreur. Un premier succès donne confiance à l'équipe ; un échec sur un cas complexe décourage pour longtemps. Décrivez la tâche retenue étape par étape, telle qu'elle est faite aujourd'hui, avant de toucher à un outil : cette description servira de cahier des charges et de base pour les tests.</p>
 <p>Les tâches répétitives se déplacent : une automatisation en fait disparaître une et en crée parfois une autre, comme la relecture de ses résultats. Une question en réunion d'équipe, « qu'avez-vous refait cette semaine ? », garde la liste à jour. Inventorier ce qui se répète, mesurer le temps récupérable et prioriser par gain et faisabilité est la première étape de la formation <a href="/cerveau-ia/">Cerveau IA</a>, qui part des processus réels de votre entreprise.</p>`,
   },
+  {
+    slug: 'formation-ia-qui-former-en-premier',
+    titre: 'Formation IA : qui former en premier dans une PME ?',
+    description:
+      "Tâches qui s'y prêtent, envie d'essayer, position de relais : comment composer la première vague d'une formation IA en PME, puis former les autres.",
+    theme: 'Choisir sa formation',
+    lecture: 5,
+    date: '2026-12-20',
+    module: { href: '/acculturation/', nom: 'la formation Acculturation IA' },
+    corps: `
+<p>Dans une PME, on ne forme pas tout le monde à l'IA en même temps ni de la même façon. Commencez par quelques personnes dont le travail contient déjà des tâches qu'un assistant IA peut alléger, qui ont envie d'essayer et que leurs collègues écoutent : elles deviendront les relais du reste de l'équipe. Le dirigeant et les managers suivent une initiation au même moment, pour comprendre ce qu'ils autorisent et fixer les règles. Les autres équipes suivent ensuite, métier par métier, à partir des usages que la première vague aura fait apparaître.</p>
+<h2>Pourquoi l'ordre compte</h2>
+<p>Former toute l'entreprise d'un coup paraît équitable, mais donne souvent une session trop générale : le comptable, la commerciale et le technicien n'ont ni les mêmes tâches ni le même point de départ. À l'inverse, former une seule personne ne change rien au collectif : elle revient à son poste sans interlocuteur. Entre les deux, une première vague bien choisie permet de tester les usages sur le vrai travail, de poser les règles et de préparer les sessions suivantes avec des exemples tirés de l'entreprise.</p>
+<h2>Trois critères pour composer la première vague</h2>
+<ul>
+<li><strong>Des tâches qui s'y prêtent.</strong> Rédaction, synthèse, réponses à des demandes récurrentes, préparation de documents : les postes qui en contiennent beaucoup verront un effet rapide.</li>
+<li><strong>L'envie d'essayer.</strong> Une personne curieuse, qui a déjà testé un assistant IA de son côté, progresse vite et entraîne les autres. Inutile de commencer par les plus réticents : ils viendront en voyant des résultats chez leurs collègues.</li>
+<li><strong>Une position de relais.</strong> Quelqu'un que l'on consulte naturellement dans l'équipe, quel que soit son titre. C'est souvent dans cette première vague que l'on trouve le futur <a href="/ressources/referent-ia-entreprise-role/">référent IA de l'entreprise</a>.</li>
+</ul>
+<h2>Le dirigeant et les managers : en même temps, pas après</h2>
+<p>Il est tentant de former « les équipes » et de laisser la direction en retrait. Ce sont pourtant les managers qui autorisent ou non les usages, qui décident du temps laissé à la pratique et qui répondent aux inquiétudes. S'ils ne savent pas ce qu'un assistant IA fait bien et fait mal, ils encadrent à l'aveugle. Une initiation courte leur suffit souvent, si elle aborde les règles à fixer (données personnelles, confidentialité, relecture) et les questions que l'équipe va leur poser.</p>
+<h2>Les vagues suivantes : par métier</h2>
+<p>Une fois la première vague revenue à son poste depuis quelques semaines, vous disposez de ce qui manquait au départ : des exemples réels, des consignes qui fonctionnent et des règles éprouvées. Les sessions suivantes peuvent alors être organisées par métier ou par service, avec des cas pratiques tirés de votre activité plutôt que d'exemples génériques.</p>
+<p>Les personnes qui manipulent peu de texte ou de données au quotidien reçoivent une sensibilisation courte : comprendre ce que leurs collègues utilisent, connaître les règles de l'entreprise, signaler une idée d'usage.</p>
+<h2>Les erreurs à éviter</h2>
+<ul>
+<li><strong>Former seulement les volontaires, sans suite.</strong> La première vague est un point de départ. Si rien n'est prévu pour les autres, l'écart se creuse dans l'équipe.</li>
+<li><strong>Choisir sur le titre plutôt que sur les tâches.</strong> Une personne à l'accueil a souvent plus d'usages immédiats qu'un responsable dont la journée est faite de réunions.</li>
+<li><strong>Former sans règles.</strong> Si la charte d'usage n'existe pas encore, la première vague est le bon moment pour la rédiger avec les personnes concernées.</li>
+<li><strong>Oublier le temps de pratique.</strong> Une personne formée qui retrouve un agenda plein n'applique rien. Prévoyez des créneaux dans les semaines qui suivent.</li>
+</ul>
+<h2>Une séquence type pour une PME</h2>
+<ol>
+<li><strong>Recenser</strong> les usages existants et les tâches qui s'y prêtent.</li>
+<li><strong>Former la direction et les managers</strong> à ce qu'il faut autoriser, encadrer et vérifier.</li>
+<li><strong>Former une première vague</strong> de quelques volontaires issus de métiers différents.</li>
+<li><strong>Recueillir</strong>, après quelques semaines, les usages qui ont pris, les consignes utiles et les difficultés.</li>
+<li><strong>Former les équipes par métier</strong> avec ces exemples, puis sensibiliser le reste de l'entreprise.</li>
+</ol>
+<p>Le programme de chaque vague se choisit avec les <a href="/ressources/choisir-formation-ia-entreprise/">critères pour comparer les formations IA</a>. Pour la direction comme pour une première vague, la formation <a href="/acculturation/">Acculturation IA</a> est le point d'entrée habituel : elle ne demande aucun prérequis et se construit à partir de vos situations de travail.</p>`,
+  },
 ];
