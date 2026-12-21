@@ -1471,4 +1471,49 @@ export const ressources = [
 </ol>
 <p>Le programme de chaque vague se choisit avec les <a href="/ressources/choisir-formation-ia-entreprise/">critères pour comparer les formations IA</a>. Pour la direction comme pour une première vague, la formation <a href="/acculturation/">Acculturation IA</a> est le point d'entrée habituel : elle ne demande aucun prérequis et se construit à partir de vos situations de travail.</p>`,
   },
+  {
+    slug: 'transcrire-reunion-ia-precautions',
+    titre: "Transcrire une réunion avec l'IA : quelles précautions ?",
+    description:
+      "Accord des participants, outil autorisé, réunions à exclure, relecture du compte rendu : les précautions avant de transcrire une réunion avec un outil d'IA.",
+    theme: 'RGPD & réglementation',
+    lecture: 5,
+    date: '2026-12-21',
+    module: { href: '/rgpd-reglementation/', nom: 'la formation RGPD & réglementation' },
+    corps: `
+<p>Avant de faire enregistrer et transcrire une réunion par un outil d'IA, prévenez les participants et assurez-vous de leur accord, utilisez un outil autorisé par l'entreprise, décidez à l'avance qui pourra lire la transcription et combien de temps elle sera conservée, puis relisez le compte rendu produit avant de le diffuser. Certaines réunions, comme un entretien individuel ou un échange couvert par une clause de confidentialité, se passent de transcription automatique.</p>
+<h2>Ce que fait un outil de transcription</h2>
+<p>Ces outils enregistrent le son d'une réunion, le convertissent en texte, puis proposent souvent un résumé, la liste des décisions et les actions à mener. Le gain est réel : un premier compte rendu est disponible dès la fin de la réunion.</p>
+<p>La contrepartie l'est aussi. La voix de chacun, ses propos, son nom et parfois son image sont transmis à l'éditeur de l'outil et traités sur ses serveurs. Il s'agit de données personnelles, et souvent d'informations confidentielles sur l'entreprise, ses clients ou ses salariés.</p>
+<h2>Prévenir les participants et obtenir leur accord</h2>
+<p>Personne ne doit découvrir après coup que la réunion a été enregistrée. Avant de lancer l'outil, dites clairement :</p>
+<ul>
+<li><strong>Ce qui est enregistré</strong> : le son, la vidéo, le partage d'écran.</li>
+<li><strong>Avec quel outil</strong> et dans quel but : produire le compte rendu.</li>
+<li><strong>Qui aura accès</strong> à l'enregistrement et à la transcription.</li>
+<li><strong>Combien de temps</strong> ils seront conservés, et quand ils seront supprimés.</li>
+</ul>
+<p>Laissez à chacun la possibilité de s'y opposer, et arrêtez l'enregistrement si quelqu'un le demande. Avec des personnes extérieures à l'entreprise, clients, candidats ou fournisseurs, la demande se fait avant la réunion, par écrit si possible. Le cadre juridique exact dépend des personnes présentes et de la nature des propos : la personne qui suit le RGPD dans votre entreprise vous indiquera l'information à donner et les règles à respecter.</p>
+<h2>Choisir l'outil et régler ce qu'il conserve</h2>
+<ul>
+<li><strong>Un outil validé par l'entreprise</strong>, avec un compte professionnel. La fonction de transcription de l'outil de visioconférence déjà en place est souvent préférable à une application installée par un participant.</li>
+<li><strong>Savoir où vont les données.</strong> Où sont stockés l'enregistrement et le texte, s'ils servent à améliorer l'outil, et comment les supprimer.</li>
+<li><strong>Désactiver les automatismes</strong> qui enregistrent toutes les réunions ou envoient la transcription à tous les participants sans relecture.</li>
+<li><strong>Limiter l'accès</strong> à l'organisateur, qui diffuse ensuite le compte rendu relu plutôt que l'enregistrement.</li>
+</ul>
+<h2>Les réunions à ne pas transcrire automatiquement</h2>
+<p>Certaines réunions n'ont pas vocation à être enregistrées :</p>
+<ul>
+<li><strong>Les entretiens individuels</strong> : entretien annuel, recadrage, échange sur une situation personnelle ou de santé.</li>
+<li><strong>Les réunions couvertes par une clause de confidentialité</strong>, ou qui portent sur des informations qu'un client ou un partenaire vous a confiées.</li>
+<li><strong>Les négociations</strong> et les discussions où les participants doivent pouvoir s'exprimer librement.</li>
+<li><strong>Les instances dont les règles de compte rendu sont déjà fixées</strong>, par la loi ou par un accord.</li>
+</ul>
+<p>Pour ces réunions, les notes se prennent à la main. L'IA peut ensuite aider à les mettre en forme, à condition d'en retirer d'abord les noms et les détails qui désignent une personne.</p>
+<h2>Relire avant de diffuser</h2>
+<p>Une transcription contient des erreurs : noms propres mal orthographiés, chiffres confondus, propos attribués au mauvais interlocuteur. Le résumé peut présenter comme une décision ce qui n'était qu'une hypothèse, ou oublier une réserve. Avant toute diffusion, comparez le compte rendu à vos notes, en commençant par les décisions, les montants, les dates et les noms. Les contrôles décrits dans <a href="/ressources/verifier-reponse-ia/">Comment vérifier une réponse d'IA</a> s'appliquent ici. Retirez aussi ce qui n'a pas sa place dans un document qui circule, comme une remarque faite en aparté.</p>
+<h2>Fixer une règle d'équipe</h2>
+<p>Pour éviter que chacun décide seul, inscrivez quelques lignes sur la transcription dans la <a href="/ressources/charte-usage-ia-entreprise/">charte d'usage de l'IA</a> : l'outil autorisé, la phrase d'annonce à prononcer en début de réunion, les réunions exclues, la durée de conservation des enregistrements et la personne qui veille à leur suppression. Reconnaître une donnée personnelle ou une information confidentielle dans une transcription, et savoir quoi en faire, se travaille sur des cas concrets dans la formation <a href="/rgpd-reglementation/">RGPD &amp; réglementation</a>.</p>
+<p class="note">Cet article donne une information générale et ne constitue pas un conseil juridique.</p>`,
+  },
 ];
