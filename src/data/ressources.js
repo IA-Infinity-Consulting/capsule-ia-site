@@ -1516,4 +1516,49 @@ export const ressources = [
 <p>Pour éviter que chacun décide seul, inscrivez quelques lignes sur la transcription dans la <a href="/ressources/charte-usage-ia-entreprise/">charte d'usage de l'IA</a> : l'outil autorisé, la phrase d'annonce à prononcer en début de réunion, les réunions exclues, la durée de conservation des enregistrements et la personne qui veille à leur suppression. Reconnaître une donnée personnelle ou une information confidentielle dans une transcription, et savoir quoi en faire, se travaille sur des cas concrets dans la formation <a href="/rgpd-reglementation/">RGPD &amp; réglementation</a>.</p>
 <p class="note">Cet article donne une information générale et ne constitue pas un conseil juridique.</p>`,
   },
+  {
+    slug: 'analyser-tableau-excel-ia',
+    titre: "Analyser un tableau Excel avec l'IA : quelle méthode ?",
+    description:
+      "Fichier nettoyé, colonnes expliquées, questions précises, totaux recalculés : la méthode pour analyser un tableau Excel avec un assistant IA.",
+    theme: 'Assistants IA',
+    lecture: 5,
+    date: '2026-12-22',
+    module: { href: '/bootcamp-copilot/', nom: 'le Bootcamp Copilot' },
+    corps: `
+<p>Pour analyser un tableau Excel avec un assistant IA, préparez d'abord un fichier propre et sans données personnelles, expliquez ce que contient chaque colonne, puis posez une question précise à la fois. Demandez toujours comment le résultat a été obtenu et recalculez les chiffres importants dans le tableur : l'assistant aide à explorer et à expliquer, il ne garantit pas les calculs.</p>
+<h2>Ce que l'IA apporte sur un tableau</h2>
+<p>Un assistant IA permet d'interroger un tableau en langage courant, sans connaître la bonne formule. Il est utile pour :</p>
+<ul>
+<li><strong>Explorer.</strong> Repérer une évolution, un écart entre deux périodes, une valeur inhabituelle.</li>
+<li><strong>Regrouper.</strong> Classer des commentaires libres par thème, ou des dépenses par catégorie.</li>
+<li><strong>Écrire une formule</strong> ou expliquer celle qu'un collègue a laissée.</li>
+<li><strong>Commenter.</strong> Transformer un tableau en quelques phrases claires pour une réunion.</li>
+</ul>
+<p>Il ne connaît pas, en revanche, l'histoire de vos chiffres : un mois faible à cause d'une fermeture ou une ligne saisie deux fois lui échappent si vous ne les signalez pas.</p>
+<h2>Préparer le fichier</h2>
+<ol>
+<li><strong>Travailler sur une copie</strong>, réduite aux colonnes utiles à la question.</li>
+<li><strong>Retirer les données personnelles et confidentielles.</strong> Noms, coordonnées et références client sont rarement nécessaires à l'analyse : voir <a href="/ressources/anonymiser-document-avant-ia/">comment anonymiser un document</a>. Utilisez dans tous les cas un outil autorisé par l'entreprise.</li>
+<li><strong>Garder une structure simple.</strong> Une seule ligne de titres, une information par colonne, une ligne par enregistrement, pas de cellules fusionnées ni de sous-totaux au milieu des données.</li>
+<li><strong>Harmoniser les valeurs.</strong> Dates au même format, mêmes unités, une seule orthographe par catégorie.</li>
+</ol>
+<h2>Expliquer les colonnes avant de poser une question</h2>
+<p>Un titre comme « Montant » ou « Date » est ambigu : hors taxes ou toutes taxes comprises, date de commande ou de facture ? Quelques lignes d'explication évitent une analyse construite sur un malentendu. Demandez ensuite à l'assistant de décrire le tableau avant de l'analyser : nombre de lignes, période couverte, cellules vides, valeurs surprenantes. Si cette description ne correspond pas à votre fichier, inutile d'aller plus loin.</p>
+<h2>Un exemple de consigne</h2>
+<p>« Voici les ventes de notre magasin sur douze mois. Une ligne correspond à une vente. “Montant” est en euros hors taxes, “Date” est la date de facture. Le magasin a fermé deux semaines en août. Commence par décrire le fichier et signale les anomalies, sans rien corriger. Présente ensuite, dans un tableau, le total par mois et par famille de produits. Indique les lignes que tu as exclues et la formule Excel qui me permet de retrouver chaque total. »</p>
+<p>Avancez ensuite par étapes : une question, une vérification, puis la question suivante.</p>
+<h2>Vérifier les résultats</h2>
+<ul>
+<li><strong>Comparer un total connu.</strong> Le chiffre d'affaires d'un mois que vous avez déjà calculé doit se retrouver à l'identique.</li>
+<li><strong>Contrôler le nombre de lignes.</strong> Un fichier long peut n'avoir été lu qu'en partie.</li>
+<li><strong>Recalculer dans le tableur</strong> tout chiffre qui sera diffusé ou qui servira à décider.</li>
+<li><strong>Tester les formules</strong> sur quelques lignes dont vous connaissez le résultat.</li>
+<li><strong>Séparer constat et explication.</strong> « Les ventes baissent en août » se vérifie ; « parce que les clients sont partis » est une hypothèse.</li>
+</ul>
+<p>Les autres contrôles sont décrits dans <a href="/ressources/verifier-reponse-ia/">Comment vérifier une réponse d'IA</a>.</p>
+<h2>Quand s'en tenir au tableur</h2>
+<p>Pour un calcul simple ou un tableau refait chaque mois à l'identique, une formule ou un tableau croisé dynamique reste plus sûr : le même fichier donne toujours le même résultat. L'IA peut alors vous aider à construire ce modèle une fois, que vous réutiliserez sans elle.</p>
+<p>Travailler sur des tableaux Excel et évaluer la fiabilité d'un résultat font partie du <a href="/bootcamp-copilot/">Bootcamp Copilot</a>, destiné aux équipes équipées de Microsoft 365.</p>`,
+  },
 ];
